@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="zh-CN" data-lang="zh">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>ZGEO — GEO vs SEO (initial brief)</title>
+<meta name="description" content="GEO vs SEO (initial brief) · docs/02_GEO_VS_SEO.md" />
+<meta name="color-scheme" content="light" />
+<meta name="theme-color" content="#f8f6fb" />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='26' fill='%236f4ca8'/%3E%3Ctext x='50' y='68' font-size='56' font-family='Segoe UI,Arial' font-weight='700' fill='white' text-anchor='middle'%3EZ%3C/text%3E%3C/svg%3E" />
+<link rel="stylesheet" href="styles.css" />
+<script defer src="app.js"></script>
+</head>
+<body>
+<header class="topbar">
+  <div class="wrap">
+    <a class="brand" href="index.html"><span class="dot">Z</span><span>ZGEO<small data-en="GEO workbench" data-zh="生成式引擎优化工作台">生成式引擎优化工作台</small></span></a>
+    <nav class="nav" aria-label="Main"><a href="index.html" data-en="Overview" data-zh="概览">概览</a><a href="tour.html" data-en="Product tour" data-zh="产品导览">产品导览</a><a href="architecture.html" data-en="Architecture" data-zh="技术架构">技术架构</a><a href="delivery.html" data-en="Delivery" data-zh="项目管理">项目管理</a><a href="docs.html" aria-current="page" data-en="Documents" data-zh="文档库">文档库</a><a href="evidence.html" data-en="Evidence" data-zh="质量证据">质量证据</a></nav>
+    <div class="tools">
+      <button class="icon-btn" type="button" data-action="search" title="Ctrl+K">⌕ <span class="label" data-en="Search" data-zh="搜索">搜索</span></button>
+      <span class="lang-toggle" role="group" aria-label="Language">
+        <button type="button" data-lang="zh" aria-pressed="true">中文</button>
+        <button type="button" data-lang="en" aria-pressed="false">EN</button>
+      </span>
+      <a class="btn" href="mailto:zwindhuang@qq.com?subject=ZGEO%20live%20demo%20request" data-en="Request a live demo" data-zh="申请在线演示">申请在线演示</a>
+      <button class="icon-btn menu-btn" type="button" aria-expanded="false" aria-label="Menu">☰</button>
+    </div>
+  </div>
+</header>
+<main>
+
+<div class="wrap doc-layout">
+  <aside class="sidebar" aria-label="Documents">
+    <div class="group">
+      <h4><span data-en="Requirements" data-zh="需求">需求</span></h4>
+      <a href="doc-requirements-req.html"><span data-en="Requirements baseline v2.0" data-zh="需求基线 v2.0">需求基线 v2.0</span></a>
+    </div>
+    <div class="group">
+      <h4><span data-en="Design &amp; workflow" data-zh="设计与流程">设计与流程</span></h4>
+      <a href="doc-design-design.html"><span data-en="Solution design v2.0" data-zh="方案设计 v2.0">方案设计 v2.0</span></a><a href="doc-design-workflows.html"><span data-en="Workflows W1–W8" data-zh="工作流 W1–W8">工作流 W1–W8</span></a><a href="doc-design-design-map.html"><span data-en="Design map (surface, data, responsibility)" data-zh="设计地图（界面、数据、职责）">设计地图（界面、数据、职责）</span></a><a href="doc-design-adr.html"><span data-en="Architecture decision records" data-zh="架构决策记录">架构决策记录</span></a><a href="doc-design-reuse-guide.html"><span data-en="Reuse guide for sibling projects" data-zh="兄弟项目复用指南">兄弟项目复用指南</span></a>
+    </div>
+    <div class="group">
+      <h4><span data-en="Research &amp; brainstorming" data-zh="研究与头脑风暴">研究与头脑风暴</span></h4>
+      <a href="doc-research-market-research.html"><span data-en="Market &amp; competitor research" data-zh="市场与竞品研究">市场与竞品研究</span></a><a href="doc-research-geo-vs-seo.html"><span data-en="GEO vs SEO" data-zh="GEO 与 SEO 的区别">GEO 与 SEO 的区别</span></a><a href="doc-research-brainstorming.html"><span data-en="Brainstorming log" data-zh="头脑风暴记录">头脑风暴记录</span></a><a href="doc-research-reference-gap-analysis.html"><span data-en="Reference product gap analysis" data-zh="标杆产品差距分析">标杆产品差距分析</span></a>
+    </div>
+    <div class="group">
+      <h4><span data-en="Specifications" data-zh="规格说明">规格说明</span></h4>
+      <a href="doc-specs-api-spec.html"><span data-en="API specification" data-zh="API 规格">API 规格</span></a><a href="doc-specs-data-model.html"><span data-en="Data model" data-zh="数据模型">数据模型</span></a><a href="doc-specs-logging-spec.html"><span data-en="Logging specification (log4j semantics)" data-zh="日志规格（log4j 语义）">日志规格（log4j 语义）</span></a><a href="doc-specs-i18n-spec.html"><span data-en="Internationalisation specification" data-zh="国际化规格">国际化规格</span></a><a href="doc-specs-security-compliance.html"><span data-en="Security &amp; compliance" data-zh="安全与合规">安全与合规</span></a><a href="doc-specs-coding-standards.html"><span data-en="Coding standards" data-zh="编码规范">编码规范</span></a><a href="doc-specs-test-plan.html"><span data-en="Test plan" data-zh="测试计划">测试计划</span></a><a href="doc-specs-fixtures.html"><span data-en="Fixtures &amp; demo data policy" data-zh="样本与演示数据规范">样本与演示数据规范</span></a><a href="doc-specs-zaitools-integration.html"><span data-en="zaitoolsplatform integration" data-zh="zaitoolsplatform 集成">zaitoolsplatform 集成</span></a>
+    </div>
+    <div class="group">
+      <h4><span data-en="PMP · Scrum · Agile" data-zh="PMP · Scrum · 敏捷">PMP · Scrum · 敏捷</span></h4>
+      <a href="doc-pmp-project-charter.html"><span data-en="Project charter" data-zh="项目章程">项目章程</span></a><a href="doc-pmp-wbs-schedule.html"><span data-en="WBS, schedule &amp; milestones" data-zh="WBS、计划与里程碑">WBS、计划与里程碑</span></a><a href="doc-pmp-risk-register.html"><span data-en="Risk register" data-zh="风险登记册">风险登记册</span></a><a href="doc-pmp-scrum-backlog.html"><span data-en="Scrum product backlog" data-zh="Scrum 产品待办">Scrum 产品待办</span></a><a href="doc-pmp-status-report.html"><span data-en="Sprint status report" data-zh="冲刺状态报告">冲刺状态报告</span></a><a href="doc-pmp-issue-log.html"><span data-en="Issue log" data-zh="问题日志">问题日志</span></a><a href="doc-pmp-revamp-plan.html"><span data-en="Revamp plan, waves W1–W8" data-zh="改版计划（W1–W8）">改版计划（W1–W8）</span></a><a href="doc-pmp-versioning.html"><span data-en="Versioning &amp; release policy" data-zh="版本与发布策略">版本与发布策略</span></a><a href="doc-pmp-test-case-catalog.html"><span data-en="Test case catalogue" data-zh="测试用例目录">测试用例目录</span></a><a href="doc-pmp-button-inventory.html"><span data-en="Button &amp; control inventory" data-zh="按钮与控件清单">按钮与控件清单</span></a>
+    </div>
+    <div class="group">
+      <h4><span data-en="Planning pack (initial)" data-zh="规划包（初期）">规划包（初期）</span></h4>
+      <a href="doc-planning-01-project-analysis-revamp-plan.html"><span data-en="Project analysis &amp; revamp plan" data-zh="项目分析与改版计划">项目分析与改版计划</span></a><a href="doc-planning-02-geo-vs-seo.html" aria-current="page"><span data-en="GEO vs SEO (initial brief)" data-zh="GEO 与 SEO（初版）">GEO 与 SEO（初版）</span></a><a href="doc-planning-03-market-competitor-analysis.html"><span data-en="Market &amp; competitor analysis (initial)" data-zh="市场与竞品分析（初版）">市场与竞品分析（初版）</span></a><a href="doc-planning-04-workflow.html"><span data-en="Workflow overview (initial)" data-zh="工作流概览（初版）">工作流概览（初版）</span></a><a href="doc-planning-05-design-map.html"><span data-en="Design map (initial)" data-zh="设计地图（初版）">设计地图（初版）</span></a><a href="doc-planning-06-brainstorm.html"><span data-en="Brainstorm (initial)" data-zh="头脑风暴（初版）">头脑风暴（初版）</span></a><a href="doc-planning-07-pmp-project-plan.html"><span data-en="PMP project plan (initial)" data-zh="PMP 项目计划（初版）">PMP 项目计划（初版）</span></a><a href="doc-planning-08-pmp-scrum-plan.html"><span data-en="PMP Scrum plan (initial)" data-zh="PMP Scrum 计划（初版）">PMP Scrum 计划（初版）</span></a>
+    </div>
+    <div class="group">
+      <h4><span data-en="Release notes" data-zh="版本记录">版本记录</span></h4>
+      <a href="doc-changelog-changelog.html"><span data-en="Changelog" data-zh="版本变更记录">版本变更记录</span></a>
+    </div></aside>
+  <article class="doc">
+    <div class="doc-meta">
+      <span class="badge neutral"><span data-en="Planning pack (initial)" data-zh="规划包（初期）">规划包（初期）</span></span>
+      <span class="badge neutral"><code>docs/02_GEO_VS_SEO.md</code></span>
+    </div>
+    <p class="note"><span data-en="Source document rendered as authored. Interface chrome is bilingual; the document keeps its original language so it stays identical to the reviewed copy in the repository." data-zh="本文档按原文呈现。界面外壳为双语，文档正文保持原语言，以确保与仓库中评审过的版本完全一致。">本文档按原文呈现。界面外壳为双语，文档正文保持原语言，以确保与仓库中评审过的版本完全一致。</span></p>
+    <p style="color:var(--mute);font-size:.82rem;margin:-6px 0 14px"><span data-en="Wide tables scroll horizontally." data-zh="表格较宽时可左右滚动。">表格较宽时可左右滚动。</span></p>
+    <div class="prose"><h1 id="02-geo-vs-seo-deep-comparison-applied-playbook">02 — GEO vs SEO (Deep Comparison &amp; Applied Playbook)</h1>
+<ul><li>Doc ID: ZGEO-RES-001 | Version 1.0.0 | Date 2026-12-24</li><li>Purpose: give the team a defensible mental model, and translate each difference into a ZGEO feature.</li></ul>
+<hr />
+<h2 id="1-one-line-definitions">1. One-line definitions</h2>
+<ul><li><strong>SEO</strong>: optimise a <em>URL</em> so a search engine ranks it high in a list of links; the user clicks.</li><li><strong>GEO (Generative Engine Optimization)</strong>: optimise an <em>entity and its passages</em> so a generative engine <strong>names, recommends, or cites</strong> it inside a synthesised answer; the user may never click.</li></ul>
+<blockquote>GEO does not replace SEO. Technical SEO, authority, and crawlability remain the foundation; GEO adds answer-level visibility on top.</blockquote>
+<hr />
+<h2 id="2-structural-comparison">2. Structural comparison</h2>
+<div class="table-wrap"><table><thead><tr><th>Dimension</th><th>SEO</th><th>GEO</th></tr></thead><tbody><tr><td>Competition unit</td><td>Page / URL</td><td>Entity + passage (a self-contained answer block)</td></tr><tr><td>Who reads the content</td><td>Crawler → index → ranking model → SERP snippet</td><td>Retrieval system → LLM context window → generated answer</td></tr><tr><td>Success event</td><td>Impression, click, session</td><td>Mention, recommendation, citation, correct fact transfer</td></tr><tr><td>Primary KPI</td><td>Keyword rank, organic sessions, CTR, conversions</td><td>Mention rate, citation share, average answer position, coverage, sentiment</td></tr><tr><td>Result stability</td><td>Rank is comparatively stable, daily-trackable</td><td>Single answer is stochastic; must be measured as a <em>rate over repeated samples</em></td></tr><tr><td>Content shape</td><td>Long page with keyword-bearing headings</td><td>40–80 word self-contained answers, tables, lists, definitions, FAQ, comparison blocks</td></tr><tr><td>Authority signal</td><td>Backlinks, domain authority</td><td>Corroboration across cited domains, entity consistency, structured data, brand mentions in third-party sources</td></tr><tr><td>Failure mode</td><td>Ranking drop</td><td>Being paraphrased wrongly, being omitted, competitor substituted</td></tr><tr><td>Attribution</td><td>Analytics referrer / search console</td><td>Often unattributable (no click) → must be measured inside the answer, not by sessions</td></tr><tr><td>Time to effect</td><td>Weeks–months</td><td>Days–weeks (content can be re-retrieved quickly), but volatile</td></tr><tr><td>Risk</td><td>Algorithm update</td><td>Model update / retrieval source shift (less predictable)</td></tr></tbody></table></div>
+<h3 id="21-metric-translation-table">2.1 Metric translation table</h3>
+<div class="table-wrap"><table><thead><tr><th>SEO metric</th><th>GEO equivalent in ZGEO</th><th>Formula / storage</th></tr></thead><tbody><tr><td>Keyword ranking</td><td>Mention rate per prompt</td><td><code>mentions ÷ answers</code> from <code>snapshots</code></td></tr><tr><td>SERP position</td><td>Average answer position</td><td>mean citation position where brand appears</td></tr><tr><td>Share of SERP</td><td>Citation share</td><td>brand citations ÷ all citations</td></tr><tr><td>Indexed pages</td><td>Coverage of prompts</td><td>prompts with ≥1 mention ÷ enabled prompts</td></tr><tr><td>Brand sentiment (SERP features)</td><td>Answer sentiment</td><td>mean polarity of mention sentences</td></tr><tr><td>Referring domains</td><td>Cited domain mix</td><td><code>source_mix</code> by domain type</td></tr><tr><td>Click-through</td><td>(not measurable)</td><td>replaced by mention/推荐 + downstream conversion survey</td></tr></tbody></table></div>
+<hr />
+<h2 id="3-how-a-generative-engine-actually-decides-pipeline-model">3. How a generative engine actually decides (pipeline model)</h2>
+<ol><li><strong>Query understanding</strong> — intent classification, language, location.</li><li><strong>Retrieval</strong> — web index / vertical index / licensed sources; returns candidate passages (not whole pages).</li><li><strong>Rerank &amp; selection</strong> — relevance, freshness, authority, corroboration, diversity.</li><li><strong>Synthesis</strong> — LLM composes answer, injects citations where grounding is used.</li><li><strong>Guardrails</strong> — safety, factual constraints, disclaimers.</li></ol>
+<p><strong>Implications for content (what ZGEO enforces):</strong></p>
+<div class="table-wrap"><table><thead><tr><th>Pipeline stage</th><th>Content requirement</th><th>ZGEO feature</th></tr></thead><tbody><tr><td>Retrieval</td><td>Passage must be self-contained, answer-first, semantically complete</td><td>&quot;Answer block&quot; template, 40–80 word lead</td></tr><tr><td>Rerank</td><td>Explicit entity names, numbers, dates, units, comparison tables</td><td>Structured templates with stat blocks</td></tr><tr><td>Synthesis</td><td>Claims must be verifiable and citable</td><td>Claim→source map, citation hooks</td></tr><tr><td>Guardrails</td><td>No absolute medical/financial promises</td><td>Rule engine (禁用项) per vertical</td></tr></tbody></table></div>
+<hr />
+<h2 id="4-what-actually-moves-the-needle-evidence-based-tactics">4. What actually moves the needle (evidence-based tactics)</h2>
+<ol><li><strong>Entity clarity</strong> — consistent brand name/aliases/legal entity/website across sources; schema.org <code>Organization</code>/<code>Product</code>/<code>FAQPage</code>.</li><li><strong>Passage engineering</strong> — one question, one direct answer, then evidence; avoid burying answers in prose.</li><li><strong>Corroboration</strong> — the same factual claim appearing in independent, cited domains raises selection probability.</li><li><strong>Comparison content</strong> — &quot;A vs B&quot;, &quot;best X for Y&quot; pages are heavily retrieved for commercial prompts.</li><li><strong>Freshness</strong> — update dates and statistics; stale numbers reduce selection.</li><li><strong>Source-type diversity</strong> — media, docs, community, owned site; different engines weight them differently.</li><li><strong>Measurement discipline</strong> — fixed prompt set, ≥3 samples, engine-level breakdown, before/after windows.</li></ol>
+<hr />
+<h2 id="5-zgeo-product-mapping-difference-feature">5. ZGEO product mapping (difference → feature)</h2>
+<div class="table-wrap"><table><thead><tr><th>GEO property</th><th>ZGEO implementation</th></tr></thead><tbody><tr><td>Stochastic answers</td><td><code>sampling.defaultSamples</code>, variance badge, min-sample guard (design.md §6.2)</td></tr><tr><td>No click attribution</td><td>In-answer metrics as primary KPI; optional survey/UTM for downstream</td></tr><tr><td>Passage-level competition</td><td>Content studio enforces answer-block structure per heading</td></tr><tr><td>Entity-centric</td><td>Brand profile + alias table + entity consistency checks across knowledge base</td></tr><tr><td>Engine-specific behaviour</td><td>Per-engine adapter + per-engine metric breakdown + per-engine content hints</td></tr><tr><td>Model/retrieval volatility</td><td>Change detection on snapshots (&quot;citation source changed&quot;), alerting</td></tr><tr><td>Wrong-fact risk</td><td>Claim→source map + review gate + fact drift monitor</td></tr></tbody></table></div>
+<hr />
+<h2 id="6-honest-limitations-communicated-to-clients-in-product">6. Honest limitations (communicated to clients in-product)</h2>
+<ul><li>GEO cannot guarantee inclusion; we measure probability, not placement.</li><li>Some engines expose no citation payload → we mark citations as <code>unavailable</code> rather than zero.</li><li>Sentiment models have error; we show the evidence sentence next to the score.</li><li>Sampling cost is real; quotas and budgets are surfaced before a run.</li></ul>
+<hr />
+<h2 id="7-reference-baselines-for-our-own-portfolio-to-be-measured-not-assumed">7. Reference baselines for our own portfolio (to be measured, not assumed)</h2>
+<p>For each sibling project (zmedicalcare, zmusic, zsmartcar, zvhouse, zhospital, zcrm…) we will:</p>
+<ol><li>Build a 30-prompt baseline set from real customer questions.</li><li>Run 3 samples × 6 engines weekly.</li><li>Record baseline mention rate and citation share (week 0), then track deltas.</li><li>Publish a monthly &quot;AI visibility report&quot; per product with evidence links.</li></ol>
+<blockquote>No number enters a report unless it is traceable to stored snapshots (req.md P1/P2).</blockquote></div>
+  </article>
+</div>
+</main>
+<footer class="site">
+  <div class="wrap">
+    <div>
+      <strong>ZGEO</strong> · v1.0.0 · 2026-12-25<br />
+      <span data-en="Public tour generated from the release evidence of the private ZGEO repository. Product screenshots contain the RENA sample brand only; no customer data is published." data-zh="公开导览由 ZGEO 私有仓库的发布证据自动生成。产品截图仅包含 RENA 示例品牌，不包含任何客户数据。">公开导览由 ZGEO 私有仓库的发布证据自动生成。产品截图仅包含 RENA 示例品牌，不包含任何客户数据。</span>
+    </div>
+    <div>
+      <a href="docs.html" data-en="Documents" data-zh="文档库">文档库</a> ·
+      <a href="evidence.html" data-en="Evidence" data-zh="质量证据">质量证据</a> ·
+      <a href="doc-changelog-changelog.html" data-en="Changelog" data-zh="版本记录">版本记录</a> ·
+      <a href="mailto:zwindhuang@qq.com" data-en="Contact" data-zh="联系我们">联系我们</a>
+    </div>
+  </div>
+</footer>
+<div class="search-overlay" role="dialog" aria-modal="true" aria-label="Search documents">
+  <div class="search-box">
+    <input type="search" placeholder="搜索文档 / Search documents…" aria-label="Search" />
+    <div class="search-results"></div>
+  </div>
+</div>
+<div class="lightbox" role="dialog" aria-modal="true" aria-label="Screenshot"><button type="button" aria-label="Close">×</button><img alt="" /></div>
+</body>
+</html>

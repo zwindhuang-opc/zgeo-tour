@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="zh-CN" data-lang="zh">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>ZGEO — 质量证据 / Evidence</title>
+<meta name="description" content="Release gate results, UAT scenarios and test coverage." />
+<meta name="color-scheme" content="light" />
+<meta name="theme-color" content="#f8f6fb" />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='26' fill='%236f4ca8'/%3E%3Ctext x='50' y='68' font-size='56' font-family='Segoe UI,Arial' font-weight='700' fill='white' text-anchor='middle'%3EZ%3C/text%3E%3C/svg%3E" />
+<link rel="stylesheet" href="styles.css" />
+<script defer src="app.js"></script>
+</head>
+<body>
+<header class="topbar">
+  <div class="wrap">
+    <a class="brand" href="index.html"><span class="dot">Z</span><span>ZGEO<small data-en="GEO workbench" data-zh="生成式引擎优化工作台">生成式引擎优化工作台</small></span></a>
+    <nav class="nav" aria-label="Main"><a href="index.html" data-en="Overview" data-zh="概览">概览</a><a href="tour.html" data-en="Product tour" data-zh="产品导览">产品导览</a><a href="architecture.html" data-en="Architecture" data-zh="技术架构">技术架构</a><a href="delivery.html" data-en="Delivery" data-zh="项目管理">项目管理</a><a href="docs.html" data-en="Documents" data-zh="文档库">文档库</a><a href="evidence.html" aria-current="page" data-en="Evidence" data-zh="质量证据">质量证据</a></nav>
+    <div class="tools">
+      <button class="icon-btn" type="button" data-action="search" title="Ctrl+K">⌕ <span class="label" data-en="Search" data-zh="搜索">搜索</span></button>
+      <span class="lang-toggle" role="group" aria-label="Language">
+        <button type="button" data-lang="zh" aria-pressed="true">中文</button>
+        <button type="button" data-lang="en" aria-pressed="false">EN</button>
+      </span>
+      <a class="btn" href="mailto:zwindhuang@qq.com?subject=ZGEO%20live%20demo%20request" data-en="Request a live demo" data-zh="申请在线演示">申请在线演示</a>
+      <button class="icon-btn menu-btn" type="button" aria-expanded="false" aria-label="Menu">☰</button>
+    </div>
+  </div>
+</header>
+<main>
+
+<section class="hero" style="padding-bottom:10px">
+  <div class="wrap">
+    <p class="eyebrow" data-en="Evidence" data-zh="质量证据">质量证据</p>
+    <h1 style="font-size:clamp(1.7rem,3.6vw,2.5rem)"><span data-en="Every claim on this site has a command behind it" data-zh="本站每个结论背后都有一条命令">本站每个结论背后都有一条命令</span></h1>
+    <p class="lede"><span data-en="The numbers below are read from the release artefacts at build time — not typed by hand. Re-run the commands in the private repository to reproduce them." data-zh="以下数字在构建时从发布产物读取，并非手工填写。在私有仓库中重新执行对应命令即可复现。">以下数字在构建时从发布产物读取，并非手工填写。在私有仓库中重新执行对应命令即可复现。</span></p>
+  </div>
+</section>
+
+<section class="section" style="padding-top:10px">
+  <div class="wrap">
+    <div class="kpi-grid">
+      <div class="kpi"><strong>270</strong><span data-en="tests passed in 109 suites" data-zh="109 个套件中的测试通过">109 个套件中的测试通过</span></div>
+      <div class="kpi"><strong>31</strong><span data-en="browser UAT scenarios" data-zh="浏览器验收场景">浏览器验收场景</span></div>
+      <div class="kpi"><strong>40</strong><span data-en="UI screenshots, overflow-gated" data-zh="界面截图，含横向溢出校验">界面截图，含横向溢出校验</span></div>
+      <div class="kpi gold"><strong>27.266s</strong><span data-en="JUnit reported test time" data-zh="JUnit 记录的测试耗时">JUnit 记录的测试耗时</span></div>
+    </div>
+
+    <div class="section-head"><div><p class="kicker" data-en="Gates" data-zh="门禁">门禁</p><h2 data-en="Release gates" data-zh="发布门禁">发布门禁</h2></div></div>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th><span data-en="Gate" data-zh="门禁">门禁</span></th><th><span data-en="Command" data-zh="命令">命令</span></th><th><span data-en="Result" data-zh="结果">结果</span></th><th><span data-en="Status" data-zh="状态">状态</span></th></tr></thead>
+        <tbody><tr><td>Unit &amp; integration tests</td><td><code>npm test</code></td><td>270 / 270</td><td><span class="badge ok">PASS</span></td></tr><tr><td>Browser UAT</td><td><code>npm run uat</code></td><td>31 / 31</td><td><span class="badge ok">PASS</span></td></tr><tr><td>Release screenshots</td><td><code>npm run screenshots</code></td><td>40 / 40</td><td><span class="badge ok">PASS</span></td></tr><tr><td>Runtime probe</td><td><code>npm run diagnose</code></td><td>0 console errors · 0 failed requests</td><td><span class="badge ok">PASS</span></td></tr><tr><td>i18n parity</td><td><code>npm run check:i18n</code></td><td>675 keys × 2 locales</td><td><span class="badge ok">PASS</span></td></tr><tr><td>CentralizedHub regression</td><td><code>npm run regression:hub</code></td><td>PASS · 5 scenarios</td><td><span class="badge ok">PASS</span></td></tr><tr><td>Hardcoding audit</td><td><code>npm run audit:hardcode</code></td><td>0 findings</td><td><span class="badge ok">PASS</span></td></tr><tr><td>Production build</td><td><code>npm run build</code></td><td>Vite build green</td><td><span class="badge ok">PASS</span></td></tr></tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <div class="section-head"><div><p class="kicker" data-en="UAT" data-zh="验收">验收</p><h2 data-en="Browser acceptance scenarios" data-zh="浏览器验收场景">浏览器验收场景</h2><p><span data-en="Driven by the installed Edge against a real API and an isolated database." data-zh="使用本机 Edge 驱动，连接真实 API 与隔离数据库。">使用本机 Edge 驱动，连接真实 API 与隔离数据库。</span></p></div><span class="badge ok">31 / 31</span></div>
+    <div class="table-wrap" style="max-height:460px;overflow-y:auto">
+      <table>
+        <thead><tr><th>ID</th><th>US</th><th><span data-en="Scenario" data-zh="场景">场景</span></th><th><span data-en="Priority" data-zh="优先级">优先级</span></th><th><span data-en="Result" data-zh="结果">结果</span></th></tr></thead>
+        <tbody><tr><td>UAT-AUTH-001</td><td>US-101</td><td>First-run bootstrap creates the owner and opens the workbench</td><td>Must</td><td><span class="badge ok">PASS</span></td></tr><tr><td>UAT-I18N-001</td><td>US-105</td><td>Language switch re-renders every label without mixed copy</td><td>Must</td><td><span class="badge ok">PASS</span></td></tr><tr><td>UAT-BRAND-001</td><td>US-201</td><td>Create a brand with aliases through the UI</td><td>Must</td><td><span class="badge ok">PASS</span></td></tr><tr><td>UAT-BRAND-002</td><td>US-202</td><td>Competitor add and delete update the selected brand</td><td>Must</td><td><span class="badge ok">PASS</span></td></tr><tr><td>UAT-OVW-002</td><td>FR-D06</td><td>Custom date window drives metrics and charts never fake a zero</td><td>Must</td><td><span class="badge ok">PASS</span></td></tr><tr><td>UAT-OVW-001</td><td>FR-D06</td><td>Overview KPI opens the evidence drawer and explains an empty window</td><td>Must</td><td><span class="badge ok">PASS</span></td></tr><tr><td>UAT-KB-001</td><td>US-203</td><td>A fact without a source is rejected, with a source it is stored</td><td>Must</td><td><span class="badge ok">PASS</span></td></tr><tr><td>UAT-KB-002</td><td>US-204</td><td>Banned claims are captured and listed</td><td>Must</td><td><span class="badge ok">PASS</span></td></tr><tr><td>UAT-PR-001</td><td>US-302</td><td>Prompt creation and duplicate rejection behave honestly</td><td>Must</td><td><span class="badge ok">PASS</span></td></tr><tr><td>UAT-PR-002</td><td>US-302</td><td>Prompt enable, bulk import and delete controls persist real changes</td><td>Must</td><td><span class="badge ok">PASS</span></td></tr><tr><td>UAT-STR-001</td><td>US-1101</td><td>Strategy map renders coverage and gaps from real tree data</td><td>Must</td><td><span class="badge ok">PASS</span></td></tr><tr><td>UAT-STR-002</td><td>US-1102</td><td>A suggested prompt from a coverage gap can be created in one click</td><td>Must</td><td><span class="badge ok">PASS</span></td></tr><tr><td>UAT-STR-003</td><td>US-1406</td><td>Strategy graph is editable: rename a persona, then delete it</td><td>Must</td><td><span class="badge ok">PASS</span></td></tr><tr><td>UAT-CNT-001</td><td>US-1408</td><td>Content studio edits, diffs, verifies, reviews and downloads a real package</td><td>Must</td><td><span class="badge ok">PASS</span></td></tr><tr><td>UAT-KB-003</td><td>US-203</td><td>Knowledge export, idempotent import and deletion operate on real JSON</td><td>Must</td><td><span class="badge ok">PASS</span></td></tr><tr><td>UAT-TRN-001</td><td>US-1104</td><td>Competitor and sentiment pages show honest empty states and switch bucket</td><td>Must</td><td><span class="badge ok">PASS</span></td></tr><tr><td>UAT-WF-002</td><td>US-1301</td><td>Closed-loop diagram draws seven nodes and navigates from a node</td><td>Must</td><td><span class="badge ok">PASS</span></td></tr><tr><td>UAT-WF-001</td><td>US-1301</td><td>Seven-step loop renders seven real steps and its jump button navigates</td><td>Must</td><td><span class="badge ok">PASS</span></td></tr><tr><td>UAT-AST-001</td><td>US-1201</td><td>GEO assistant answers from real data and offers a jump action</td><td>Must</td><td><span class="badge ok">PASS</span></td></tr><tr><td>UAT-AST-002</td><td>US-1201</td><td>Assistant explains an unreachable API and recovers through Retry</td><td>Must</td><td><span class="badge ok">PASS</span></td></tr><tr><td>UAT-RUN-001</td><td>US-501</td><td>Runs page blocks starting without a credential and links to engines</td><td>Must</td><td><span class="badge ok">PASS</span></td></tr><tr><td>UAT-ENG-001</td><td>US-401</td><td>Engine matrix lists every provider as not configured</td><td>Must</td><td><span class="badge ok">PASS</span></td></tr><tr><td>UAT-ENG-002</td><td>US-401</td><td>Credential save masks the secret and removal restores fail-closed state</td><td>Must</td><td><span class="badge ok">PASS</span></td></tr><tr><td>UAT-AUT-001</td><td>US-1105</td><td>Automation creates a real rule and fails closed when run without a key</td><td>Must</td><td><span class="badge ok">PASS</span></td></tr><tr><td>UAT-AUT-002</td><td>US-1110</td><td>Completion callback refuses a private target and exposes the secret once</td><td>Must</td><td><span class="badge ok">PASS</span></td></tr><tr><td>UAT-MET-002</td><td>US-503</td><td>Analytics charts and the date filter read the same window</td><td>Must</td><td><span class="badge ok">PASS</span></td></tr><tr><td>UAT-MET-001</td><td>US-503</td><td>Analytics shows null-with-reason instead of fabricated zeros</td><td>Must</td><td><span class="badge ok">PASS</span></td></tr><tr><td>UAT-AUD-001</td><td>US-601</td><td>Audit blocks a private target and explains the policy</td><td>Must</td><td><span class="badge ok">PASS</span></td></tr><tr><td>UAT-ACC-001</td><td>US-107</td><td>Owner manages a real account and the user completes self-service</td><td>Must</td><td><span class="badge ok">PASS</span></td></tr><tr><td>UAT-AUTH-002</td><td>US-101</td><td>Sign out returns to the login screen and protects the API</td><td>Must</td><td><span class="badge ok">PASS</span></td></tr><tr><td>UAT-UI-000</td><td>US-105</td><td>No uncaught console/page errors during the run</td><td>Must</td><td><span class="badge ok">PASS</span></td></tr></tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <div class="two-col">
+      <div class="panel">
+        <h3 data-en="Runtime probe" data-zh="运行时巡检">运行时巡检</h3>
+        <p><span data-en="Every page walked in a real browser; charts asserted to draw real geometry when samples exist." data-zh="在真实浏览器中走遍每个页面；有样本时断言图表绘制出真实几何图形。">在真实浏览器中走遍每个页面；有样本时断言图表绘制出真实几何图形。</span></p>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th><span data-en="Page" data-zh="页面">页面</span></th><th>SVG</th><th><span data-en="Drawn" data-zh="已绘制">已绘制</span></th></tr></thead>
+            <tbody><tr><td>数据总览</td><td>2</td><td>4</td></tr><tr><td>效果分析</td><td>2</td><td>27</td></tr><tr><td>竞品追踪</td><td>1</td><td>6</td></tr><tr><td>舆情监测</td><td>1</td><td>6</td></tr></tbody>
+          </table>
+        </div>
+        <ul class="list-clean" style="margin-top:12px">
+          <li><span><span data-en="Console errors" data-zh="浏览器报错">浏览器报错</span></span><strong>0</strong></li>
+          <li><span><span data-en="Failed requests" data-zh="失败请求">失败请求</span></span><strong>0</strong></li>
+          <li><span><span data-en="Findings" data-zh="发现项">发现项</span></span><strong>0</strong></li>
+        </ul>
+      </div>
+      <div class="panel">
+        <h3 data-en="CentralizedHub regression matrix" data-zh="CentralizedHub 回归矩阵">CentralizedHub 回归矩阵</h3>
+        <p><span data-en="Shared cross-project suites run against this release." data-zh="共享的跨项目测试套件在本版本上运行。">共享的跨项目测试套件在本版本上运行。</span></p>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>#</th><th><span data-en="Scenario" data-zh="场景">场景</span></th><th><span data-en="Result" data-zh="结果">结果</span></th></tr></thead>
+            <tbody><tr><td>1</td><td>hub-self-tests</td><td><span class="badge ok">PASS</span></td></tr><tr><td>2</td><td>zgeo-static-unit-build</td><td><span class="badge ok">PASS</span></td></tr><tr><td>3</td><td>zgeo-browser-workflows</td><td><span class="badge ok">PASS</span></td></tr><tr><td>4</td><td>zgeo-visual-repeatability</td><td><span class="badge ok">PASS</span></td></tr><tr><td>5</td><td>zgeo-production-runtime</td><td><span class="badge ok">PASS</span></td></tr></tbody>
+          </table>
+        </div>
+        <p style="margin-top:12px"><span data-en="JUnit artefact" data-zh="JUnit 产物">JUnit 产物</span>: <code>reports/junit/TEST-zgeo.xml</code></p>
+        <p><span data-en="UI captures" data-zh="界面截图">界面截图</span>: <code>screenshots/v1.0.0/</code> (70)</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <div class="section-head"><div><p class="kicker" data-en="Test suites" data-zh="测试套件">测试套件</p><h2 data-en="What is covered" data-zh="覆盖范围">覆盖范围</h2></div><span class="badge ok">109 <span data-en="suites" data-zh="个套件">个套件</span></span></div>
+    <div class="table-wrap" style="max-height:520px;overflow-y:auto">
+      <table>
+        <thead><tr><th><span data-en="Suite" data-zh="套件">套件</span></th><th><span data-en="Tests" data-zh="用例">用例</span></th><th><span data-en="Failed" data-zh="失败">失败</span></th></tr></thead>
+        <tbody><tr><td><code>packages/geo-core/tests/audit-rules.test.js</code></td><td>8</td><td>0</td></tr><tr><td><code>packages/geo-core/tests/content.test.js</code></td><td>18</td><td>0</td></tr><tr><td><code>packages/geo-core/tests/contract.test.js</code></td><td>12</td><td>0</td></tr><tr><td><code>packages/geo-core/tests/extract.test.js</code></td><td>13</td><td>0</td></tr><tr><td><code>packages/geo-core/tests/loop.test.js</code></td><td>13</td><td>0</td></tr><tr><td><code>packages/geo-core/tests/metrics.test.js</code></td><td>11</td><td>0</td></tr><tr><td><code>packages/geo-core/tests/prompts.test.js</code></td><td>11</td><td>0</td></tr><tr><td><code>packages/geo-core/tests/robots.test.js</code></td><td>9</td><td>0</td></tr><tr><td><code>packages/geo-core/tests/schedule.test.js</code></td><td>8</td><td>0</td></tr><tr><td><code>packages/geo-core/tests/scoring.test.js</code></td><td>13</td><td>0</td></tr><tr><td><code>packages/geo-core/tests/sentiment.test.js</code></td><td>8</td><td>0</td></tr><tr><td><code>packages/geo-core/tests/strategy.test.js</code></td><td>5</td><td>0</td></tr><tr><td><code>packages/geo-core/tests/text.test.js</code></td><td>13</td><td>0</td></tr><tr><td><code>packages/geo-core/tests/timeline.test.js</code></td><td>8</td><td>0</td></tr><tr><td><code>apps/api/tests/api.test.js</code></td><td>90</td><td>0</td></tr><tr><td><code>apps/api/tests/zaitools.test.js</code></td><td>10</td><td>0</td></tr><tr><td><code>apps/web/tests/chart-geometry.test.js</code></td><td>9</td><td>0</td></tr><tr><td><code>apps/web/tests/client.test.js</code></td><td>5</td><td>0</td></tr><tr><td><code>apps/web/tests/i18n.test.js</code></td><td>4</td><td>0</td></tr><tr><td><code>apps/web/tests/theme.test.js</code></td><td>2</td><td>0</td></tr></tbody>
+      </table>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="site">
+  <div class="wrap">
+    <div>
+      <strong>ZGEO</strong> · v1.0.0 · 2026-12-25<br />
+      <span data-en="Public tour generated from the release evidence of the private ZGEO repository. Product screenshots contain the RENA sample brand only; no customer data is published." data-zh="公开导览由 ZGEO 私有仓库的发布证据自动生成。产品截图仅包含 RENA 示例品牌，不包含任何客户数据。">公开导览由 ZGEO 私有仓库的发布证据自动生成。产品截图仅包含 RENA 示例品牌，不包含任何客户数据。</span>
+    </div>
+    <div>
+      <a href="docs.html" data-en="Documents" data-zh="文档库">文档库</a> ·
+      <a href="evidence.html" data-en="Evidence" data-zh="质量证据">质量证据</a> ·
+      <a href="doc-changelog-changelog.html" data-en="Changelog" data-zh="版本记录">版本记录</a> ·
+      <a href="mailto:zwindhuang@qq.com" data-en="Contact" data-zh="联系我们">联系我们</a>
+    </div>
+  </div>
+</footer>
+<div class="search-overlay" role="dialog" aria-modal="true" aria-label="Search documents">
+  <div class="search-box">
+    <input type="search" placeholder="搜索文档 / Search documents…" aria-label="Search" />
+    <div class="search-results"></div>
+  </div>
+</div>
+<div class="lightbox" role="dialog" aria-modal="true" aria-label="Screenshot"><button type="button" aria-label="Close">×</button><img alt="" /></div>
+</body>
+</html>

@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="zh-CN" data-lang="zh">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>ZGEO — Test plan</title>
+<meta name="description" content="Test plan · docs/specs/TEST_PLAN.md" />
+<meta name="color-scheme" content="light" />
+<meta name="theme-color" content="#f8f6fb" />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='26' fill='%236f4ca8'/%3E%3Ctext x='50' y='68' font-size='56' font-family='Segoe UI,Arial' font-weight='700' fill='white' text-anchor='middle'%3EZ%3C/text%3E%3C/svg%3E" />
+<link rel="stylesheet" href="styles.css" />
+<script defer src="app.js"></script>
+</head>
+<body>
+<header class="topbar">
+  <div class="wrap">
+    <a class="brand" href="index.html"><span class="dot">Z</span><span>ZGEO<small data-en="GEO workbench" data-zh="生成式引擎优化工作台">生成式引擎优化工作台</small></span></a>
+    <nav class="nav" aria-label="Main"><a href="index.html" data-en="Overview" data-zh="概览">概览</a><a href="tour.html" data-en="Product tour" data-zh="产品导览">产品导览</a><a href="architecture.html" data-en="Architecture" data-zh="技术架构">技术架构</a><a href="delivery.html" data-en="Delivery" data-zh="项目管理">项目管理</a><a href="docs.html" aria-current="page" data-en="Documents" data-zh="文档库">文档库</a><a href="evidence.html" data-en="Evidence" data-zh="质量证据">质量证据</a></nav>
+    <div class="tools">
+      <button class="icon-btn" type="button" data-action="search" title="Ctrl+K">⌕ <span class="label" data-en="Search" data-zh="搜索">搜索</span></button>
+      <span class="lang-toggle" role="group" aria-label="Language">
+        <button type="button" data-lang="zh" aria-pressed="true">中文</button>
+        <button type="button" data-lang="en" aria-pressed="false">EN</button>
+      </span>
+      <a class="btn" href="mailto:zwindhuang@qq.com?subject=ZGEO%20live%20demo%20request" data-en="Request a live demo" data-zh="申请在线演示">申请在线演示</a>
+      <button class="icon-btn menu-btn" type="button" aria-expanded="false" aria-label="Menu">☰</button>
+    </div>
+  </div>
+</header>
+<main>
+
+<div class="wrap doc-layout">
+  <aside class="sidebar" aria-label="Documents">
+    <div class="group">
+      <h4><span data-en="Requirements" data-zh="需求">需求</span></h4>
+      <a href="doc-requirements-req.html"><span data-en="Requirements baseline v2.0" data-zh="需求基线 v2.0">需求基线 v2.0</span></a>
+    </div>
+    <div class="group">
+      <h4><span data-en="Design &amp; workflow" data-zh="设计与流程">设计与流程</span></h4>
+      <a href="doc-design-design.html"><span data-en="Solution design v2.0" data-zh="方案设计 v2.0">方案设计 v2.0</span></a><a href="doc-design-workflows.html"><span data-en="Workflows W1–W8" data-zh="工作流 W1–W8">工作流 W1–W8</span></a><a href="doc-design-design-map.html"><span data-en="Design map (surface, data, responsibility)" data-zh="设计地图（界面、数据、职责）">设计地图（界面、数据、职责）</span></a><a href="doc-design-adr.html"><span data-en="Architecture decision records" data-zh="架构决策记录">架构决策记录</span></a><a href="doc-design-reuse-guide.html"><span data-en="Reuse guide for sibling projects" data-zh="兄弟项目复用指南">兄弟项目复用指南</span></a>
+    </div>
+    <div class="group">
+      <h4><span data-en="Research &amp; brainstorming" data-zh="研究与头脑风暴">研究与头脑风暴</span></h4>
+      <a href="doc-research-market-research.html"><span data-en="Market &amp; competitor research" data-zh="市场与竞品研究">市场与竞品研究</span></a><a href="doc-research-geo-vs-seo.html"><span data-en="GEO vs SEO" data-zh="GEO 与 SEO 的区别">GEO 与 SEO 的区别</span></a><a href="doc-research-brainstorming.html"><span data-en="Brainstorming log" data-zh="头脑风暴记录">头脑风暴记录</span></a><a href="doc-research-reference-gap-analysis.html"><span data-en="Reference product gap analysis" data-zh="标杆产品差距分析">标杆产品差距分析</span></a>
+    </div>
+    <div class="group">
+      <h4><span data-en="Specifications" data-zh="规格说明">规格说明</span></h4>
+      <a href="doc-specs-api-spec.html"><span data-en="API specification" data-zh="API 规格">API 规格</span></a><a href="doc-specs-data-model.html"><span data-en="Data model" data-zh="数据模型">数据模型</span></a><a href="doc-specs-logging-spec.html"><span data-en="Logging specification (log4j semantics)" data-zh="日志规格（log4j 语义）">日志规格（log4j 语义）</span></a><a href="doc-specs-i18n-spec.html"><span data-en="Internationalisation specification" data-zh="国际化规格">国际化规格</span></a><a href="doc-specs-security-compliance.html"><span data-en="Security &amp; compliance" data-zh="安全与合规">安全与合规</span></a><a href="doc-specs-coding-standards.html"><span data-en="Coding standards" data-zh="编码规范">编码规范</span></a><a href="doc-specs-test-plan.html" aria-current="page"><span data-en="Test plan" data-zh="测试计划">测试计划</span></a><a href="doc-specs-fixtures.html"><span data-en="Fixtures &amp; demo data policy" data-zh="样本与演示数据规范">样本与演示数据规范</span></a><a href="doc-specs-zaitools-integration.html"><span data-en="zaitoolsplatform integration" data-zh="zaitoolsplatform 集成">zaitoolsplatform 集成</span></a>
+    </div>
+    <div class="group">
+      <h4><span data-en="PMP · Scrum · Agile" data-zh="PMP · Scrum · 敏捷">PMP · Scrum · 敏捷</span></h4>
+      <a href="doc-pmp-project-charter.html"><span data-en="Project charter" data-zh="项目章程">项目章程</span></a><a href="doc-pmp-wbs-schedule.html"><span data-en="WBS, schedule &amp; milestones" data-zh="WBS、计划与里程碑">WBS、计划与里程碑</span></a><a href="doc-pmp-risk-register.html"><span data-en="Risk register" data-zh="风险登记册">风险登记册</span></a><a href="doc-pmp-scrum-backlog.html"><span data-en="Scrum product backlog" data-zh="Scrum 产品待办">Scrum 产品待办</span></a><a href="doc-pmp-status-report.html"><span data-en="Sprint status report" data-zh="冲刺状态报告">冲刺状态报告</span></a><a href="doc-pmp-issue-log.html"><span data-en="Issue log" data-zh="问题日志">问题日志</span></a><a href="doc-pmp-revamp-plan.html"><span data-en="Revamp plan, waves W1–W8" data-zh="改版计划（W1–W8）">改版计划（W1–W8）</span></a><a href="doc-pmp-versioning.html"><span data-en="Versioning &amp; release policy" data-zh="版本与发布策略">版本与发布策略</span></a><a href="doc-pmp-test-case-catalog.html"><span data-en="Test case catalogue" data-zh="测试用例目录">测试用例目录</span></a><a href="doc-pmp-button-inventory.html"><span data-en="Button &amp; control inventory" data-zh="按钮与控件清单">按钮与控件清单</span></a>
+    </div>
+    <div class="group">
+      <h4><span data-en="Planning pack (initial)" data-zh="规划包（初期）">规划包（初期）</span></h4>
+      <a href="doc-planning-01-project-analysis-revamp-plan.html"><span data-en="Project analysis &amp; revamp plan" data-zh="项目分析与改版计划">项目分析与改版计划</span></a><a href="doc-planning-02-geo-vs-seo.html"><span data-en="GEO vs SEO (initial brief)" data-zh="GEO 与 SEO（初版）">GEO 与 SEO（初版）</span></a><a href="doc-planning-03-market-competitor-analysis.html"><span data-en="Market &amp; competitor analysis (initial)" data-zh="市场与竞品分析（初版）">市场与竞品分析（初版）</span></a><a href="doc-planning-04-workflow.html"><span data-en="Workflow overview (initial)" data-zh="工作流概览（初版）">工作流概览（初版）</span></a><a href="doc-planning-05-design-map.html"><span data-en="Design map (initial)" data-zh="设计地图（初版）">设计地图（初版）</span></a><a href="doc-planning-06-brainstorm.html"><span data-en="Brainstorm (initial)" data-zh="头脑风暴（初版）">头脑风暴（初版）</span></a><a href="doc-planning-07-pmp-project-plan.html"><span data-en="PMP project plan (initial)" data-zh="PMP 项目计划（初版）">PMP 项目计划（初版）</span></a><a href="doc-planning-08-pmp-scrum-plan.html"><span data-en="PMP Scrum plan (initial)" data-zh="PMP Scrum 计划（初版）">PMP Scrum 计划（初版）</span></a>
+    </div>
+    <div class="group">
+      <h4><span data-en="Release notes" data-zh="版本记录">版本记录</span></h4>
+      <a href="doc-changelog-changelog.html"><span data-en="Changelog" data-zh="版本变更记录">版本变更记录</span></a>
+    </div></aside>
+  <article class="doc">
+    <div class="doc-meta">
+      <span class="badge neutral"><span data-en="Specifications" data-zh="规格说明">规格说明</span></span>
+      <span class="badge neutral"><code>docs/specs/TEST_PLAN.md</code></span>
+    </div>
+    <p class="note"><span data-en="Source document rendered as authored. Interface chrome is bilingual; the document keeps its original language so it stays identical to the reviewed copy in the repository." data-zh="本文档按原文呈现。界面外壳为双语，文档正文保持原语言，以确保与仓库中评审过的版本完全一致。">本文档按原文呈现。界面外壳为双语，文档正文保持原语言，以确保与仓库中评审过的版本完全一致。</span></p>
+    <p style="color:var(--mute);font-size:.82rem;margin:-6px 0 14px"><span data-en="Wide tables scroll horizontally." data-zh="表格较宽时可左右滚动。">表格较宽时可左右滚动。</span></p>
+    <div class="prose"><h1 id="test-plan-junit-compatible">Test Plan (JUnit-compatible)</h1>
+<h2 id="1-strategy">1. Strategy</h2>
+<div class="table-wrap"><table><thead><tr><th>Layer</th><th>Tool</th><th>Scope</th><th>Gate</th></tr></thead><tbody><tr><td>Unit</td><td>Vitest</td><td><code>packages/geo-core</code> pure functions, utils</td><td>100% of exported functions have ≥1 test</td></tr><tr><td>Contract</td><td>Vitest</td><td>engine adapter contract (mocked transport)</td><td>every registered adapter</td></tr><tr><td>Integration</td><td>Vitest + supertest-style in-process fetch</td><td>API routes against a temp SQLite file</td><td>all write endpoints + error paths</td></tr><tr><td>Browser smoke</td><td>Playwright (optional, manual gate)</td><td>login → dashboard → audit → drill-down</td><td>no console errors, correct empty states</td></tr><tr><td>Static</td><td>custom script</td><td>i18n key parity, no <code>console.log</code>, no hardcoded URLs</td><td>build fails on violation</td></tr></tbody></table></div>
+<p><strong>JUnit XML</strong> is emitted by the Vitest JUnit reporter to <code>reports/junit/TEST-*.xml</code> so results open in any JUnit viewer (the owner&#39;s requested artefact).</p>
+<p>Environment for tests: <code>GEO_ENV=test</code>, temp DB under <code>data/test-*.sqlite</code>, log level <code>WARN</code>, <code>GEO_DEMO_MODE=false</code>. No network calls in tests — transports are injected.</p>
+<h2 id="2-test-ids-requirements">2. Test IDs → requirements</h2>
+<div class="table-wrap"><table><thead><tr><th>Test ID</th><th>Requirement</th><th>Assertion</th></tr></thead><tbody><tr><td>T-MET-01</td><td>FR-AN-04</td><td>SoV with zero competitor mentions returns <code>null</code> + <code>INSUFFICIENT_DATA</code></td></tr><tr><td>T-MET-02</td><td>req §6</td><td>visibility with 0 successful samples → <code>null</code>, never <code>0</code></td></tr><tr><td>T-MET-03</td><td>req §6</td><td>first-mention rank excludes non-mentions but reports gaps</td></tr><tr><td>T-MET-04</td><td>FR-AN-06</td><td>single-sample run → <code>stability: null</code></td></tr><tr><td>T-MET-05</td><td>req §6</td><td>priority weighting changes the aggregate as specified</td></tr><tr><td>T-EXT-01</td><td>FR-AN-01</td><td>20 bilingual snippets → expected mention vector</td></tr><tr><td>T-EXT-02</td><td>FR-AN-01</td><td>negative alias suppresses a false positive</td></tr><tr><td>T-EXT-03</td><td>FR-AN-03</td><td><code>https://www.brand.com/x</code> matches <code>brand.com</code>; <code>notbrand.com</code> does not</td></tr><tr><td>T-SEN-01</td><td>FR-AN-05</td><td>negation window flips polarity; method recorded as <code>lexicon</code></td></tr><tr><td>T-AUD-01</td><td>FR-AU-02</td><td>robots parser: <code>Disallow: /</code> for GPTBot → <code>fail</code> with matched line</td></tr><tr><td>T-AUD-02</td><td>FR-AU-02</td><td>agent absent from robots → falls back to <code>User-agent: *</code></td></tr><tr><td>T-AUD-03</td><td>FR-AU-03</td><td>missing llms.txt → <code>missing</code>, not <code>fail</code>-with-crash</td></tr><tr><td>T-AUD-04</td><td>FR-AU-04</td><td>invalid JSON-LD reports byte offset</td></tr><tr><td>T-AUD-05</td><td>FR-AU-05</td><td>answer-first heuristic deducts for preamble</td></tr><tr><td>T-AUD-06</td><td>FR-AU-01</td><td>full audit completes with zero credentials</td></tr><tr><td>T-RUN-01</td><td>FR-RUN-01/03</td><td>1 of 2 engines failing → run <code>partial</code>, successful samples persisted</td></tr><tr><td>T-RUN-02</td><td>FR-RUN-04</td><td>archived text returned byte-identical</td></tr><tr><td>T-RUN-03</td><td>FR-RUN-05</td><td>duplicate POST inside window returns same run id</td></tr><tr><td>T-RUN-04</td><td>FR-RUN-02</td><td>retry executes with backoff on retryable error, not on 401</td></tr><tr><td>T-AUTH-01</td><td>FR-AUTH-01</td><td>wrong password → 401, no hash leakage</td></tr><tr><td>T-AUTH-02</td><td>FR-AUTH-02</td><td>viewer write → 403</td></tr><tr><td>T-AUTH-03</td><td>FR-AUTH-03</td><td>one audit_log row per successful write</td></tr><tr><td>T-VLT-01</td><td>FR-EN-02</td><td>credential stored as ciphertext; API returns masked tail</td></tr><tr><td>T-VLT-02</td><td>FR-EN-02</td><td>decrypt requires master key; wrong key → <code>INTERNAL_ERROR</code></td></tr><tr><td>T-PB-01</td><td>FR-PB-02</td><td>connector failure stores provider body verbatim, job <code>failed</code></td></tr><tr><td>T-CT-01</td><td>FR-CT-03</td><td>banned claim blocks approval with exact span</td></tr><tr><td>T-CT-02</td><td>FR-CT-02</td><td>composer produces a draft with zero credentials, <code>method=composer</code></td></tr><tr><td>T-CT-03</td><td>FR-CT-04</td><td>structure score reproducible from stored text</td></tr><tr><td>T-PL-01</td><td>FR-PL-01</td><td>access log line per request with matching <code>reqId</code></td></tr><tr><td>T-PL-02</td><td>FR-PL-01</td><td>secret values never appear in logs</td></tr><tr><td>T-PL-03</td><td>FR-PL-04</td><td>i18n key parity zh-CN ↔ en-US</td></tr><tr><td>T-PL-04</td><td>FR-PL-03</td><td>error envelope shape for 404/500</td></tr></tbody></table></div>
+<h2 id="3-entry-exit-criteria">3. Entry / exit criteria</h2>
+<ul><li>Entry: build compiles, DB migrates, fixtures load.</li><li>Exit (per sprint): all tests green, coverage ≥80% on <code>geo-core</code> + <code>apps/api/src/modules</code>, JUnit XML present in <code>reports/junit/</code>, zero S1/S2 open defects.</li></ul>
+<h2 id="4-defect-workflow">4. Defect workflow</h2>
+<p>Fail → issue log entry (<code>ISS-*</code>) with test id, expected vs actual, log excerpt → fix → regression test added → test id updated. No defect closed without a regression test.</p>
+<h2 id="5-non-functional-verification">5. Non-functional verification</h2>
+<div class="table-wrap"><table><thead><tr><th>NFR</th><th>How verified</th></tr></thead><tbody><tr><td>NFR-02 performance</td><td>seed 20k samples, measure P95 of <code>/reports/overview</code> with a script</td></tr><tr><td>NFR-04 reliability</td><td>kill process mid-run, restart, assert requeue + no duplicate samples</td></tr><tr><td>NFR-05 security</td><td>checklist in <code>SECURITY_COMPLIANCE.md</code> + secret-scan test</td></tr><tr><td>NFR-11 accessibility</td><td>keyboard-only tab walk, focus ring visible, contrast AA check</td></tr><tr><td>NFR-12 extensibility</td><td>add a stub adapter in test, ensure registry picks it up without core edits</td></tr></tbody></table></div>
+<h2 id="6-reporting">6. Reporting</h2>
+<p><code>reports/junit/TEST-&lt;suite&gt;.xml</code> + <code>reports/coverage/index.html</code> + human summary in <code>docs/pmp/STATUS_REPORT.md</code> per sprint.</p></div>
+  </article>
+</div>
+</main>
+<footer class="site">
+  <div class="wrap">
+    <div>
+      <strong>ZGEO</strong> · v1.0.0 · 2026-12-25<br />
+      <span data-en="Public tour generated from the release evidence of the private ZGEO repository. Product screenshots contain the RENA sample brand only; no customer data is published." data-zh="公开导览由 ZGEO 私有仓库的发布证据自动生成。产品截图仅包含 RENA 示例品牌，不包含任何客户数据。">公开导览由 ZGEO 私有仓库的发布证据自动生成。产品截图仅包含 RENA 示例品牌，不包含任何客户数据。</span>
+    </div>
+    <div>
+      <a href="docs.html" data-en="Documents" data-zh="文档库">文档库</a> ·
+      <a href="evidence.html" data-en="Evidence" data-zh="质量证据">质量证据</a> ·
+      <a href="doc-changelog-changelog.html" data-en="Changelog" data-zh="版本记录">版本记录</a> ·
+      <a href="mailto:zwindhuang@qq.com" data-en="Contact" data-zh="联系我们">联系我们</a>
+    </div>
+  </div>
+</footer>
+<div class="search-overlay" role="dialog" aria-modal="true" aria-label="Search documents">
+  <div class="search-box">
+    <input type="search" placeholder="搜索文档 / Search documents…" aria-label="Search" />
+    <div class="search-results"></div>
+  </div>
+</div>
+<div class="lightbox" role="dialog" aria-modal="true" aria-label="Screenshot"><button type="button" aria-label="Close">×</button><img alt="" /></div>
+</body>
+</html>

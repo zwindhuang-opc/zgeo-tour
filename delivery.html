@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="zh-CN" data-lang="zh">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>ZGEO — 项目管理 / Delivery</title>
+<meta name="description" content="PMP, Scrum and Agile records for ZGEO." />
+<meta name="color-scheme" content="light" />
+<meta name="theme-color" content="#f8f6fb" />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='26' fill='%236f4ca8'/%3E%3Ctext x='50' y='68' font-size='56' font-family='Segoe UI,Arial' font-weight='700' fill='white' text-anchor='middle'%3EZ%3C/text%3E%3C/svg%3E" />
+<link rel="stylesheet" href="styles.css" />
+<script defer src="app.js"></script>
+</head>
+<body>
+<header class="topbar">
+  <div class="wrap">
+    <a class="brand" href="index.html"><span class="dot">Z</span><span>ZGEO<small data-en="GEO workbench" data-zh="生成式引擎优化工作台">生成式引擎优化工作台</small></span></a>
+    <nav class="nav" aria-label="Main"><a href="index.html" data-en="Overview" data-zh="概览">概览</a><a href="tour.html" data-en="Product tour" data-zh="产品导览">产品导览</a><a href="architecture.html" data-en="Architecture" data-zh="技术架构">技术架构</a><a href="delivery.html" aria-current="page" data-en="Delivery" data-zh="项目管理">项目管理</a><a href="docs.html" data-en="Documents" data-zh="文档库">文档库</a><a href="evidence.html" data-en="Evidence" data-zh="质量证据">质量证据</a></nav>
+    <div class="tools">
+      <button class="icon-btn" type="button" data-action="search" title="Ctrl+K">⌕ <span class="label" data-en="Search" data-zh="搜索">搜索</span></button>
+      <span class="lang-toggle" role="group" aria-label="Language">
+        <button type="button" data-lang="zh" aria-pressed="true">中文</button>
+        <button type="button" data-lang="en" aria-pressed="false">EN</button>
+      </span>
+      <a class="btn" href="mailto:zwindhuang@qq.com?subject=ZGEO%20live%20demo%20request" data-en="Request a live demo" data-zh="申请在线演示">申请在线演示</a>
+      <button class="icon-btn menu-btn" type="button" aria-expanded="false" aria-label="Menu">☰</button>
+    </div>
+  </div>
+</header>
+<main>
+
+<section class="hero" style="padding-bottom:10px">
+  <div class="wrap">
+    <p class="eyebrow" data-en="Delivery" data-zh="项目管理">项目管理</p>
+    <h1 style="font-size:clamp(1.7rem,3.6vw,2.5rem)"><span data-en="PMP discipline with a Scrum rhythm" data-zh="PMP 的管理纪律，Scrum 的迭代节奏">PMP 的管理纪律，Scrum 的迭代节奏</span></h1>
+    <p class="lede"><span data-en="Charter, WBS, risk register and issue log are kept as living documents; delivery runs in two-week sprints with a Definition of Done that blocks the release tag." data-zh="项目章程、WBS、风险登记册与问题日志都是持续维护的活文档；交付按两周冲刺推进，完成定义不达标就不能打发布标签。">项目章程、WBS、风险登记册与问题日志都是持续维护的活文档；交付按两周冲刺推进，完成定义不达标就不能打发布标签。</span></p>
+  </div>
+</section>
+
+<section class="section" style="padding-top:10px">
+  <div class="wrap">
+    <div class="kpi-grid">
+      <div class="kpi"><strong>11</strong><span data-en="epics in the backlog" data-zh="待办中的史诗">待办中的史诗</span></div>
+      <div class="kpi"><strong>90</strong><span data-en="user stories tracked" data-zh="跟踪的用户故事">跟踪的用户故事</span></div>
+      <div class="kpi"><strong>63 / 81</strong><span data-en="issues closed" data-zh="已关闭的问题">已关闭的问题</span></div>
+      <div class="kpi gold"><strong>16</strong><span data-en="risks with owner and mitigation" data-zh="带责任人与缓解措施的风险">带责任人与缓解措施的风险</span></div>
+    </div>
+
+    <div class="two-col">
+      <div class="panel">
+        <h3 data-en="Agile operating model" data-zh="敏捷运作方式">敏捷运作方式</h3>
+        <div class="table-wrap">
+          <table><tbody>
+            <tr><th style="width:32%"><span data-en="Sprint length" data-zh="Sprint 周期">Sprint 周期</span></th><td><span data-en="2 weeks, planning → build → hardening → review → retro → release" data-zh="两周：计划 → 构建 → 加固 → 评审 → 回顾 → 发布">两周：计划 → 构建 → 加固 → 评审 → 回顾 → 发布</span></td></tr><tr><th style="width:32%"><span data-en="Estimation" data-zh="估算">估算</span></th><td><span data-en="Fibonacci story points; capacity ≈ 40 SP per sprint" data-zh="斐波那契故事点；每冲刺容量约 40 点">斐波那契故事点；每冲刺容量约 40 点</span></td></tr><tr><th style="width:32%"><span data-en="Definition of Ready" data-zh="就绪定义">就绪定义</span></th><td><span data-en="acceptance criteria + requirement id + test id + UI states" data-zh="验收标准 + 需求编号 + 测试编号 + 界面状态">验收标准 + 需求编号 + 测试编号 + 界面状态</span></td></tr><tr><th style="width:32%"><span data-en="Definition of Done" data-zh="完成定义">完成定义</span></th><td><span data-en="req.md §7, nine gates including tests, i18n, screenshots, docs" data-zh="req.md 第 7 节，九项门禁含测试、国际化、截图、文档">req.md 第 7 节，九项门禁含测试、国际化、截图、文档</span></td></tr>
+          </tbody></table>
+        </div>
+      </div>
+      <div class="panel">
+        <h3 data-en="Issue log by severity" data-zh="按严重度分布的问题">按严重度分布的问题</h3>
+        <div class="bars">
+          <div class="bar-row"><span>S1 · <span data-en="blocker" data-zh="阻断">阻断</span></span><span class="bar"><i class="ok" style="width:23%"></i></span><span>18</span></div><div class="bar-row"><span>S2 · <span data-en="major" data-zh="严重">严重</span></span><span class="bar"><i class="ok" style="width:49%"></i></span><span>39</span></div><div class="bar-row"><span>S3 · <span data-en="minor" data-zh="次要">次要</span></span><span class="bar"><i class="ok" style="width:27%"></i></span><span>21</span></div><div class="bar-row"><span>S4 · <span data-en="cosmetic" data-zh="外观">外观</span></span><span class="bar"><i class="ok" style="width:1%"></i></span><span>1</span></div>
+        </div>
+        <ul class="list-clean" style="margin-top:14px">
+          <li><span><span data-en="Fixed" data-zh="已修复">已修复</span></span><strong>63</strong></li>
+          <li><span><span data-en="Awaiting external input" data-zh="等待外部条件">等待外部条件</span></span><strong>14</strong></li>
+          <li><span><span data-en="In progress" data-zh="处理中">处理中</span></span><strong>1</strong></li>
+          <li><span><span data-en="Open" data-zh="未处理">未处理</span></span><strong>1</strong></li>
+          <li><span><span data-en="Won&#39;t fix, with reason" data-zh="不修复（附原因）">不修复（附原因）</span></span><strong>1</strong></li>
+          <li><span><span data-en="Deferred to a later wave" data-zh="延后到后续波次">延后到后续波次</span></span><strong>1</strong></li>
+        </ul>
+        <p style="margin:12px 0 0"><a href="doc-pmp-issue-log.html"><span data-en="Open the issue log" data-zh="打开问题日志">打开问题日志</span> →</a></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <div class="section-head"><div><p class="kicker" data-en="Risk register" data-zh="风险登记册">风险登记册</p><h2 data-en="Highest exposures first" data-zh="按暴露值从高到低">按暴露值从高到低</h2></div><a class="btn ghost" href="doc-pmp-risk-register.html"><span data-en="Full register" data-zh="完整登记册">完整登记册</span></a></div>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>ID</th><th><span data-en="Risk" data-zh="风险">风险</span></th><th><span data-en="Category" data-zh="类别">类别</span></th><th>P</th><th>I</th><th><span data-en="Exposure" data-zh="暴露值">暴露值</span></th></tr></thead>
+        <tbody><tr><td><strong>R-02</strong></td><td>No provider credential available → no real sampling possible</td><td>Delivery</td><td>3</td><td>5</td><td><span class="badge neutral">5</span></td></tr><tr><td><strong>R-06</strong></td><td>Legal/ToS risk of automated querying</td><td>Compliance</td><td>2</td><td>5</td><td><span class="badge neutral">5</span></td></tr><tr><td><strong>R-08</strong></td><td>Secret leakage via logs or API responses</td><td>Security</td><td>2</td><td>5</td><td><span class="badge neutral">5</span></td></tr><tr><td><strong>R-16</strong></td><td>Reviewer cannot reproduce a reported metric</td><td>Trust</td><td>1</td><td>5</td><td><span class="badge neutral">5</span></td></tr><tr><td><strong>R-01</strong></td><td>Engine APIs change request/response shape or deprecate endpoints</td><td>Technical</td><td>4</td><td>4</td><td><span class="badge neutral">4</span></td></tr><tr><td><strong>R-05</strong></td><td>API cost overrun</td><td>Financial</td><td>3</td><td>4</td><td><span class="badge neutral">4</span></td></tr></tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <div class="cards">
+      <article class="card"><h3><span data-en="Charter" data-zh="项目章程">项目章程</span></h3><p><span data-en="Goal, in-scope and explicitly out-of-scope capabilities." data-zh="目标、范围内与明确排除的能力。">目标、范围内与明确排除的能力。</span></p><p style="margin-top:10px"><a href="doc-pmp-project-charter.html"><span data-en="Read" data-zh="阅读">阅读</span> →</a></p></article>
+      <article class="card"><h3><span data-en="WBS &amp; schedule" data-zh="WBS 与计划">WBS 与计划</span></h3><p><span data-en="Work packages, sprint timetable and milestone gates M0–M8." data-zh="工作包、冲刺时间表与 M0–M8 里程碑门禁。">工作包、冲刺时间表与 M0–M8 里程碑门禁。</span></p><p style="margin-top:10px"><a href="doc-pmp-wbs-schedule.html"><span data-en="Read" data-zh="阅读">阅读</span> →</a></p></article>
+      <article class="card"><h3><span data-en="Scrum backlog" data-zh="Scrum 待办">Scrum 待办</span></h3><p><span data-en="Eleven epics decomposed into stories with acceptance criteria." data-zh="十一个史诗拆解为带验收标准的故事。">十一个史诗拆解为带验收标准的故事。</span></p><p style="margin-top:10px"><a href="doc-pmp-scrum-backlog.html"><span data-en="Read" data-zh="阅读">阅读</span> →</a></p></article>
+      <article class="card"><h3><span data-en="Status report" data-zh="状态报告">状态报告</span></h3><p><span data-en="What shipped, what was fixed and what remains blocked." data-zh="已交付、已修复与仍然阻塞的内容。">已交付、已修复与仍然阻塞的内容。</span></p><p style="margin-top:10px"><a href="doc-pmp-status-report.html"><span data-en="Read" data-zh="阅读">阅读</span> →</a></p></article>
+      <article class="card"><h3><span data-en="Versioning policy" data-zh="版本策略">版本策略</span></h3><p><span data-en="Semantic versioning, branch guards and dual-remote backup." data-zh="语义化版本、分支门禁与双远端备份。">语义化版本、分支门禁与双远端备份。</span></p><p style="margin-top:10px"><a href="doc-pmp-versioning.html"><span data-en="Read" data-zh="阅读">阅读</span> →</a></p></article>
+      <article class="card"><h3><span data-en="Test catalogue" data-zh="测试用例目录">测试用例目录</span></h3><p><span data-en="Numbered cases mapped to requirements and user stories." data-zh="编号用例，映射到需求与用户故事。">编号用例，映射到需求与用户故事。</span></p><p style="margin-top:10px"><a href="doc-pmp-test-case-catalog.html"><span data-en="Read" data-zh="阅读">阅读</span> →</a></p></article>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="site">
+  <div class="wrap">
+    <div>
+      <strong>ZGEO</strong> · v1.0.0 · 2026-12-25<br />
+      <span data-en="Public tour generated from the release evidence of the private ZGEO repository. Product screenshots contain the RENA sample brand only; no customer data is published." data-zh="公开导览由 ZGEO 私有仓库的发布证据自动生成。产品截图仅包含 RENA 示例品牌，不包含任何客户数据。">公开导览由 ZGEO 私有仓库的发布证据自动生成。产品截图仅包含 RENA 示例品牌，不包含任何客户数据。</span>
+    </div>
+    <div>
+      <a href="docs.html" data-en="Documents" data-zh="文档库">文档库</a> ·
+      <a href="evidence.html" data-en="Evidence" data-zh="质量证据">质量证据</a> ·
+      <a href="doc-changelog-changelog.html" data-en="Changelog" data-zh="版本记录">版本记录</a> ·
+      <a href="mailto:zwindhuang@qq.com" data-en="Contact" data-zh="联系我们">联系我们</a>
+    </div>
+  </div>
+</footer>
+<div class="search-overlay" role="dialog" aria-modal="true" aria-label="Search documents">
+  <div class="search-box">
+    <input type="search" placeholder="搜索文档 / Search documents…" aria-label="Search" />
+    <div class="search-results"></div>
+  </div>
+</div>
+<div class="lightbox" role="dialog" aria-modal="true" aria-label="Screenshot"><button type="button" aria-label="Close">×</button><img alt="" /></div>
+</body>
+</html>

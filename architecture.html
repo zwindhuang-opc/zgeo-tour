@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="zh-CN" data-lang="zh">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>ZGEO — 技术架构 / Architecture</title>
+<meta name="description" content="How the ZGEO monorepo is structured and how failures are surfaced." />
+<meta name="color-scheme" content="light" />
+<meta name="theme-color" content="#f8f6fb" />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='26' fill='%236f4ca8'/%3E%3Ctext x='50' y='68' font-size='56' font-family='Segoe UI,Arial' font-weight='700' fill='white' text-anchor='middle'%3EZ%3C/text%3E%3C/svg%3E" />
+<link rel="stylesheet" href="styles.css" />
+<script defer src="app.js"></script>
+</head>
+<body>
+<header class="topbar">
+  <div class="wrap">
+    <a class="brand" href="index.html"><span class="dot">Z</span><span>ZGEO<small data-en="GEO workbench" data-zh="生成式引擎优化工作台">生成式引擎优化工作台</small></span></a>
+    <nav class="nav" aria-label="Main"><a href="index.html" data-en="Overview" data-zh="概览">概览</a><a href="tour.html" data-en="Product tour" data-zh="产品导览">产品导览</a><a href="architecture.html" aria-current="page" data-en="Architecture" data-zh="技术架构">技术架构</a><a href="delivery.html" data-en="Delivery" data-zh="项目管理">项目管理</a><a href="docs.html" data-en="Documents" data-zh="文档库">文档库</a><a href="evidence.html" data-en="Evidence" data-zh="质量证据">质量证据</a></nav>
+    <div class="tools">
+      <button class="icon-btn" type="button" data-action="search" title="Ctrl+K">⌕ <span class="label" data-en="Search" data-zh="搜索">搜索</span></button>
+      <span class="lang-toggle" role="group" aria-label="Language">
+        <button type="button" data-lang="zh" aria-pressed="true">中文</button>
+        <button type="button" data-lang="en" aria-pressed="false">EN</button>
+      </span>
+      <a class="btn" href="mailto:zwindhuang@qq.com?subject=ZGEO%20live%20demo%20request" data-en="Request a live demo" data-zh="申请在线演示">申请在线演示</a>
+      <button class="icon-btn menu-btn" type="button" aria-expanded="false" aria-label="Menu">☰</button>
+    </div>
+  </div>
+</header>
+<main>
+
+<section class="hero" style="padding-bottom:10px">
+  <div class="wrap">
+    <p class="eyebrow" data-en="Architecture" data-zh="技术架构">技术架构</p>
+    <h1 style="font-size:clamp(1.7rem,3.6vw,2.5rem)"><span data-en="Pure maths, one I/O layer, honest failure states" data-zh="纯算法、单一 I/O 层、诚实的失败状态">纯算法、单一 I/O 层、诚实的失败状态</span></h1>
+    <p class="lede"><span data-en="A monorepo with three workspaces: the reusable core, the HTTP API and the React workbench. Providers are adapters, metrics are pure functions and the UI only formats." data-zh="单仓库三个工作区：可复用核心、HTTP API 与 React 工作台。厂商接口是适配器，指标是纯函数，界面只做格式化。">单仓库三个工作区：可复用核心、HTTP API 与 React 工作台。厂商接口是适配器，指标是纯函数，界面只做格式化。</span></p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <div class="panel" style="overflow-x:auto">
+      <svg viewBox="0 0 960 400" role="img" aria-label="ZGEO architecture" style="width:100%;min-width:720px;height:auto">
+        <defs>
+          <linearGradient id="gBrand" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0" stop-color="#8f6bd0"/><stop offset="1" stop-color="#6f4ca8"/>
+          </linearGradient>
+          <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+            <path d="M0 0 L10 5 L0 10 z" fill="#cbb9dc"/>
+          </marker>
+        </defs>
+        <g font-family="Segoe UI, Arial" font-size="13" fill="#292334">
+          <rect x="20" y="40" width="210" height="120" rx="16" fill="#ffffff" stroke="#e2d9ec"/>
+          <text x="36" y="70" font-weight="700">React workbench</text>
+          <text x="36" y="92" fill="#5c536a">15 views · bilingual</text>
+          <text x="36" y="112" fill="#5c536a">no business maths</text>
+          <text x="36" y="136" fill="#71677e">apps/web</text>
+
+          <rect x="290" y="40" width="240" height="120" rx="16" fill="#ffffff" stroke="#e2d9ec"/>
+          <text x="306" y="70" font-weight="700">HTTP API</text>
+          <text x="306" y="92" fill="#5c536a">auth · RBAC · routes</text>
+          <text x="306" y="112" fill="#5c536a">orchestrator · scheduler</text>
+          <text x="306" y="136" fill="#71677e">apps/api</text>
+
+          <rect x="590" y="40" width="200" height="120" rx="16" fill="url(#gBrand)"/>
+          <text x="606" y="70" font-weight="700" fill="#ffffff">geo-core</text>
+          <text x="606" y="92" fill="#efe6fb">metrics · extract</text>
+          <text x="606" y="112" fill="#efe6fb">audit · sentiment</text>
+          <text x="606" y="136" fill="#d9c9ef">pure, reusable</text>
+
+          <rect x="820" y="40" width="120" height="120" rx="16" fill="#ffffff" stroke="#e2d9ec"/>
+          <text x="834" y="70" font-weight="700">Engines</text>
+          <text x="834" y="92" fill="#5c536a">OpenAI</text>
+          <text x="834" y="110" fill="#5c536a">Gemini</text>
+          <text x="834" y="128" fill="#5c536a">Perplexity</text>
+          <text x="834" y="146" fill="#5c536a">Gateway</text>
+
+          <line x1="230" y1="100" x2="288" y2="100" stroke="#cbb9dc" stroke-width="2" marker-end="url(#arrow)"/>
+          <line x1="530" y1="100" x2="588" y2="100" stroke="#cbb9dc" stroke-width="2" marker-end="url(#arrow)"/>
+          <line x1="790" y1="100" x2="818" y2="100" stroke="#cbb9dc" stroke-width="2" marker-end="url(#arrow)"/>
+
+          <rect x="20" y="230" width="200" height="110" rx="16" fill="#ffffff" stroke="#e2d9ec"/>
+          <text x="36" y="258" font-weight="700">SQLite (WAL)</text>
+          <text x="36" y="280" fill="#5c536a">append-only answers</text>
+          <text x="36" y="300" fill="#5c536a">immutable versions</text>
+          <text x="36" y="322" fill="#71677e">retention sweeps</text>
+
+          <rect x="250" y="230" width="200" height="110" rx="16" fill="#ffffff" stroke="#e2d9ec"/>
+          <text x="266" y="258" font-weight="700">Credential vault</text>
+          <text x="266" y="280" fill="#5c536a">AES-256-GCM</text>
+          <text x="266" y="300" fill="#5c536a">masked responses</text>
+          <text x="266" y="322" fill="#71677e">per-rule AAD</text>
+
+          <rect x="480" y="230" width="200" height="110" rx="16" fill="#ffffff" stroke="#e2d9ec"/>
+          <text x="496" y="258" font-weight="700">Logging</text>
+          <text x="496" y="280" fill="#5c536a">log4j semantics</text>
+          <text x="496" y="300" fill="#5c536a">MDC + redaction</text>
+          <text x="496" y="322" fill="#71677e">JSON appenders</text>
+
+          <rect x="710" y="230" width="230" height="110" rx="16" fill="#ffffff" stroke="#e2d9ec"/>
+          <text x="726" y="258" font-weight="700">Automation</text>
+          <text x="726" y="280" fill="#5c536a">cron ticks · overlap guard</text>
+          <text x="726" y="300" fill="#5c536a">HMAC webhooks</text>
+          <text x="726" y="322" fill="#71677e">SSRF validated</text>
+
+          <line x1="410" y1="162" x2="410" y2="228" stroke="#cbb9dc" stroke-width="2" marker-end="url(#arrow)"/>
+          <line x1="410" y1="162" x2="350" y2="228" stroke="#cbb9dc" stroke-width="2" marker-end="url(#arrow)"/>
+          <line x1="410" y1="162" x2="580" y2="228" stroke="#cbb9dc" stroke-width="2" marker-end="url(#arrow)"/>
+          <line x1="410" y1="162" x2="820" y2="228" stroke="#cbb9dc" stroke-width="2" marker-end="url(#arrow)"/>
+        </g>
+      </svg>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <div class="section-head"><div><p class="kicker" data-en="Responsibility map" data-zh="职责地图">职责地图</p><h2 data-en="Where each concern lives" data-zh="每类关注点所在的位置">每类关注点所在的位置</h2></div></div>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th><span data-en="Concern" data-zh="关注点">关注点</span></th><th><span data-en="Package" data-zh="包">包</span></th><th><span data-en="Why there" data-zh="放在这里的原因">放在这里的原因</span></th></tr></thead>
+        <tbody><tr><td>Metric maths</td><td><code>geo-core/metrics</code></td><td>Pure functions; reused by sibling projects.</td></tr><tr><td>Mention extraction</td><td><code>geo-core/extract</code></td><td>Word-boundary and CJK aware; unit-tested golden set.</td></tr><tr><td>Sentiment</td><td><code>geo-core/sentiment</code></td><td>Pluggable judge with a deterministic default.</td></tr><tr><td>Engine contract</td><td><code>geo-core/engines/contract</code></td><td>Vendor-neutral request/response normalisation.</td></tr><tr><td>Audit rules</td><td><code>geo-core/audit/rules</code></td><td>Deterministic, evidence-returning checks.</td></tr><tr><td>Engine adapters</td><td><code>apps/api/src/modules/engines</code></td><td>All network I/O for providers lives here.</td></tr><tr><td>Persistence</td><td><code>apps/api/src/db</code></td><td>The only place that contains SQL.</td></tr><tr><td>Orchestration</td><td><code>apps/api/src/modules/runs</code></td><td>Queue, leases, concurrency, retry, partial failure.</td></tr><tr><td>Secrets</td><td><code>apps/api/src/modules/vault</code></td><td>AES-256-GCM at rest with rule-specific AAD.</td></tr><tr><td>Presentation</td><td><code>apps/web</code></td><td>Formatting only; no business logic.</td></tr></tbody>
+      </table>
+    </div>
+    <p style="margin-top:12px"><a href="doc-design-design-map.html"><span data-en="Read the full design map" data-zh="阅读完整设计地图">阅读完整设计地图</span> →</a></p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <div class="section-head"><div><p class="kicker" data-en="Delivery waves" data-zh="交付波次">交付波次</p><h2 data-en="Released in waves, gated by nine DoD checks" data-zh="按波次发布，由九项完成定义门禁把关">按波次发布，由九项完成定义门禁把关</h2></div></div>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th><span data-en="Wave" data-zh="波次">波次</span></th><th><span data-en="Release" data-zh="版本">版本</span></th><th><span data-en="Goal" data-zh="目标">目标</span></th><th><span data-en="Status" data-zh="状态">状态</span></th></tr></thead>
+        <tbody><tr><td><strong>W1</strong></td><td>v0.22.0</td><td>Proof: evidence-grade dashboard</td><td><span class="badge ok">已交付</span></td></tr><tr><td><strong>W2</strong></td><td>v0.23.0</td><td>Guidance: onboarding wizard + editable strategy graph</td><td><span class="badge ok">已交付</span></td></tr><tr><td><strong>W3</strong></td><td>v0.24.0</td><td>Execution: production content studio with claim guard</td><td><span class="badge ok">已交付</span></td></tr><tr><td><strong>W4</strong></td><td>v0.25.0</td><td>Distribution: real publishing connectors and receipts</td><td><span class="badge neutral">计划中</span></td></tr><tr><td><strong>W5</strong></td><td>v0.26.0</td><td>Operations: reports, alerts, scheduled audits</td><td><span class="badge neutral">计划中</span></td></tr><tr><td><strong>W6</strong></td><td>v0.27.0</td><td>Reuse: public API, embed widget, credits</td><td><span class="badge neutral">计划中</span></td></tr><tr><td><strong>W7</strong></td><td>v0.28.0</td><td>Agent: zunicornagent runtime with a human gate</td><td><span class="badge neutral">计划中</span></td></tr><tr><td><strong>W8</strong></td><td>v0.29.0</td><td>Polish: ANNA/ZMusic-grade UX and accessibility</td><td><span class="badge neutral">计划中</span></td></tr></tbody>
+      </table>
+    </div>
+    <p style="margin-top:12px"><a href="doc-pmp-revamp-plan.html"><span data-en="Read the revamp plan" data-zh="阅读改版计划">阅读改版计划</span> →</a> · <a href="doc-design-workflows.html"><span data-en="Read the workflows" data-zh="阅读工作流">阅读工作流</span> →</a></p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <div class="section-head"><div><p class="kicker" data-en="Failure map" data-zh="失败地图">失败地图</p><h2 data-en="What the user sees when something is missing" data-zh="缺少条件时用户看到的内容">缺少条件时用户看到的内容</h2></div></div>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th><span data-en="Condition" data-zh="条件">条件</span></th><th><span data-en="UI state" data-zh="界面状态">界面状态</span></th><th><span data-en="API code" data-zh="API 代码">API 代码</span></th></tr></thead>
+        <tbody><tr><td>No engine credential</td><td>BLOCKED card with the exact missing item</td><td><code>PROVIDER_NOT_CONFIGURED</code></td></tr><tr><td>No samples in range</td><td>NOT_MEASURED plus a run action</td><td><code>INSUFFICIENT_DATA</code></td></tr><tr><td>Some samples failed</td><td>Amber banner with N/M failed and a drill-down</td><td><code>partial run</code></td></tr><tr><td>Provider rate limited</td><td>Per-sample error chip</td><td><code>PROVIDER_RATE_LIMITED</code></td></tr><tr><td>Audit target unreachable</td><td>Red check with DNS/HTTP detail</td><td><code>TARGET_UNREACHABLE</code></td></tr><tr><td>Unsourced claim in content</td><td>Approval blocked with the offending span</td><td><code>CLAIM_VIOLATION</code></td></tr><tr><td>Insufficient role</td><td>Inline &quot;no permission&quot;</td><td><code>FORBIDDEN</code></td></tr></tbody>
+      </table>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="site">
+  <div class="wrap">
+    <div>
+      <strong>ZGEO</strong> · v1.0.0 · 2026-12-25<br />
+      <span data-en="Public tour generated from the release evidence of the private ZGEO repository. Product screenshots contain the RENA sample brand only; no customer data is published." data-zh="公开导览由 ZGEO 私有仓库的发布证据自动生成。产品截图仅包含 RENA 示例品牌，不包含任何客户数据。">公开导览由 ZGEO 私有仓库的发布证据自动生成。产品截图仅包含 RENA 示例品牌，不包含任何客户数据。</span>
+    </div>
+    <div>
+      <a href="docs.html" data-en="Documents" data-zh="文档库">文档库</a> ·
+      <a href="evidence.html" data-en="Evidence" data-zh="质量证据">质量证据</a> ·
+      <a href="doc-changelog-changelog.html" data-en="Changelog" data-zh="版本记录">版本记录</a> ·
+      <a href="mailto:zwindhuang@qq.com" data-en="Contact" data-zh="联系我们">联系我们</a>
+    </div>
+  </div>
+</footer>
+<div class="search-overlay" role="dialog" aria-modal="true" aria-label="Search documents">
+  <div class="search-box">
+    <input type="search" placeholder="搜索文档 / Search documents…" aria-label="Search" />
+    <div class="search-results"></div>
+  </div>
+</div>
+<div class="lightbox" role="dialog" aria-modal="true" aria-label="Screenshot"><button type="button" aria-label="Close">×</button><img alt="" /></div>
+</body>
+</html>

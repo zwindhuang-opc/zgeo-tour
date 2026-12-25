@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="zh-CN" data-lang="zh">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>ZGEO — 生成式引擎优化工作台</title>
+<meta name="description" content="ZGEO measures brand visibility inside AI answers, explains the result and closes the loop." />
+<meta name="color-scheme" content="light" />
+<meta name="theme-color" content="#f8f6fb" />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='26' fill='%236f4ca8'/%3E%3Ctext x='50' y='68' font-size='56' font-family='Segoe UI,Arial' font-weight='700' fill='white' text-anchor='middle'%3EZ%3C/text%3E%3C/svg%3E" />
+<link rel="stylesheet" href="styles.css" />
+<script defer src="app.js"></script>
+</head>
+<body>
+<header class="topbar">
+  <div class="wrap">
+    <a class="brand" href="index.html"><span class="dot">Z</span><span>ZGEO<small data-en="GEO workbench" data-zh="生成式引擎优化工作台">生成式引擎优化工作台</small></span></a>
+    <nav class="nav" aria-label="Main"><a href="index.html" aria-current="page" data-en="Overview" data-zh="概览">概览</a><a href="tour.html" data-en="Product tour" data-zh="产品导览">产品导览</a><a href="architecture.html" data-en="Architecture" data-zh="技术架构">技术架构</a><a href="delivery.html" data-en="Delivery" data-zh="项目管理">项目管理</a><a href="docs.html" data-en="Documents" data-zh="文档库">文档库</a><a href="evidence.html" data-en="Evidence" data-zh="质量证据">质量证据</a></nav>
+    <div class="tools">
+      <button class="icon-btn" type="button" data-action="search" title="Ctrl+K">⌕ <span class="label" data-en="Search" data-zh="搜索">搜索</span></button>
+      <span class="lang-toggle" role="group" aria-label="Language">
+        <button type="button" data-lang="zh" aria-pressed="true">中文</button>
+        <button type="button" data-lang="en" aria-pressed="false">EN</button>
+      </span>
+      <a class="btn" href="mailto:zwindhuang@qq.com?subject=ZGEO%20live%20demo%20request" data-en="Request a live demo" data-zh="申请在线演示">申请在线演示</a>
+      <button class="icon-btn menu-btn" type="button" aria-expanded="false" aria-label="Menu">☰</button>
+    </div>
+  </div>
+</header>
+<main>
+
+<section class="hero">
+  <div class="wrap">
+    <p class="eyebrow" data-en="Release v1.0.0 · 2026-12-25" data-zh="版本 v1.0.0 · 2026-12-25">版本 v1.0.0 · 2026-12-25</p>
+    <h1><span data-en="Make your brand the answer that AI search gives." data-zh="让你的品牌成为 AI 搜索给出的那个答案。">让你的品牌成为 AI 搜索给出的那个答案。</span></h1>
+    <p class="lede"><span data-en="ZGEO measures how often AI engines mention a brand, explains why, drafts grounded content and then re-measures the result — a closed loop instead of a dashboard of unverifiable charts." data-zh="ZGEO 测量 AI 引擎提及品牌的真实频率，解释原因，基于可溯源事实产出内容，再重新测量结果 —— 是一条闭环，而不是一堆无法验证的图表。">ZGEO 测量 AI 引擎提及品牌的真实频率，解释原因，基于可溯源事实产出内容，再重新测量结果 —— 是一条闭环，而不是一堆无法验证的图表。</span></p>
+    <div class="hero-actions">
+      <a class="btn" href="tour.html" data-en="Browse the product tour" data-zh="浏览产品导览">浏览产品导览</a>
+      <a class="btn ghost" href="evidence.html" data-en="See the test evidence" data-zh="查看测试证据">查看测试证据</a>
+      <a class="btn ghost" href="mailto:zwindhuang@qq.com?subject=ZGEO%20live%20demo%20request" data-en="Request a live demo" data-zh="申请在线演示">申请在线演示</a>
+    </div>
+    <div class="stats">
+      <div class="stat gold"><strong>v1.0.0</strong><span data-en="Release under the V-policy" data-zh="按 V 版本策略发布的基线">按 V 版本策略发布的基线</span></div>
+      <div class="stat"><strong>270</strong><span data-en="automated tests, 0 failures" data-zh="自动化测试全部通过">自动化测试全部通过</span></div>
+      <div class="stat"><strong>31</strong><span data-en="browser UAT scenarios green" data-zh="浏览器验收场景通过">浏览器验收场景通过</span></div>
+      <div class="stat"><strong>40</strong><span data-en="release screenshots, overflow-gated" data-zh="发布截图，含横向溢出校验">发布截图，含横向溢出校验</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <div class="section-head">
+      <div>
+        <p class="kicker" data-en="The loop" data-zh="闭环">闭环</p>
+        <h2 data-en="Seven steps, every status computed from real rows" data-zh="七个步骤，每个状态都由真实数据算出">七个步骤，每个状态都由真实数据算出</h2>
+        <p data-en="With no samples the steps stay empty and name the missing prerequisite — they never turn green for show." data-zh="没有样本时步骤保持为空并指出缺失的前置条件，绝不为了好看而变绿。">没有样本时步骤保持为空并指出缺失的前置条件，绝不为了好看而变绿。</p>
+      </div>
+    </div>
+    <div class="loop-strip">
+      <div class="loop-step"><b>1. <span data-en="Brand profile" data-zh="品牌档案">品牌档案</span></b></div><div class="loop-step"><b>2. <span data-en="Competitive frame" data-zh="竞争格局">竞争格局</span></b></div><div class="loop-step"><b>3. <span data-en="Strategy map" data-zh="策略地图">策略地图</span></b></div><div class="loop-step"><b>4. <span data-en="Prompt matrix" data-zh="问题矩阵">问题矩阵</span></b></div><div class="loop-step"><b>5. <span data-en="AI sampling" data-zh="真实采样">真实采样</span></b></div><div class="loop-step"><b>6. <span data-en="Content &amp; review" data-zh="内容与审阅">内容与审阅</span></b></div><div class="loop-step"><b>7. <span data-en="Feedback &amp; re-optimise" data-zh="反馈再优化">反馈再优化</span></b></div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <div class="section-head">
+      <div>
+        <p class="kicker" data-en="Capabilities" data-zh="能力">能力</p>
+        <h2 data-en="What the workbench actually does" data-zh="工作台实际具备的能力">工作台实际具备的能力</h2>
+      </div>
+    </div>
+    <div class="cards">
+      <article class="card"><h3><span class="num">1</span><span data-en="Multi-engine real sampling" data-zh="多引擎真实采样">多引擎真实采样</span></h3><p>OpenAI, Gemini, Perplexity and an OpenAI-compatible gateway (DeepSeek, Kimi, Qwen, Zhipu, Doubao). Raw answers are archived verbatim before anything is computed.</p></article><article class="card"><h3><span class="num">2</span><span data-en="Recomputable metrics" data-zh="可复算的指标">可复算的指标</span></h3><p>Visibility, citation rate, share of voice and first-mention rank are recomputed from archived answers. Every KPI drills into the exact answer that produced it.</p></article><article class="card"><h3><span class="num">3</span><span data-en="No invented data" data-zh="零造假数据契约">零造假数据契约</span></h3><p>An unmeasured series is omitted, never drawn as zero. Empty numbers carry a reason code such as NO_SAMPLES, and providers that are not configured say so.</p></article><article class="card"><h3><span class="num">4</span><span data-en="Technical GEO audit" data-zh="技术 GEO 审计">技术 GEO 审计</span></h3><p>robots.txt, llms.txt, JSON-LD, sitemap and page structure are checked by weighted rules over an SSRF-safe fetcher, then diffed against the previous audit.</p></article><article class="card"><h3><span class="num">5</span><span data-en="Strategy map &amp; prompts" data-zh="策略地图与问题矩阵">策略地图与问题矩阵</span></h3><p>Persona → scenario → intent → prompt is a live graph. Intents without prompts are surfaced as coverage gaps instead of being hidden.</p></article><article class="card"><h3><span class="num">6</span><span data-en="Content studio" data-zh="内容工作室">内容工作室</span></h3><p>Drafts are grounded in sourced facts. The claim guard blocks unsourced numbers, versions are immutable, review is enforced and exports are downloadable.</p></article><article class="card"><h3><span class="num">7</span><span data-en="Closed-loop re-optimisation" data-zh="闭环再优化">闭环再优化</span></h3><p>Fix priority ranks actions by weight × gap × reachability; after publishing, the same prompt set is re-measured and the delta is attached to the action.</p></article><article class="card"><h3><span class="num">8</span><span data-en="Governance &amp; security" data-zh="治理与安全">治理与安全</span></h3><p>Five config-driven roles, AES-256-GCM credential vault, request-correlated audit log, retention sweeps and a fully bilingual interface.</p></article>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <div class="section-head">
+      <div>
+        <p class="kicker" data-en="Evidence" data-zh="证据">证据</p>
+        <h2 data-en="Numbers come with a way to check them" data-zh="每个数字都带有核对方式">每个数字都带有核对方式</h2>
+      </div>
+      <a class="btn ghost" href="evidence.html" data-en="Full evidence" data-zh="完整证据">完整证据</a>
+    </div>
+    <div class="panel">
+      <div class="kpi-grid" style="margin-bottom:0">
+        <div class="kpi"><strong>270</strong><span data-en="tests in 109 suites" data-zh="109 个套件中的测试">109 个套件中的测试</span></div>
+        <div class="kpi"><strong>675</strong><span data-en="bilingual keys in parity" data-zh="双语键值完全对齐">双语键值完全对齐</span></div>
+        <div class="kpi"><strong>1,505</strong><span data-en="named controls across 60 page states" data-zh="60 个页面状态下被点名的控件">60 个页面状态下被点名的控件</span></div>
+        <div class="kpi"><strong>0</strong><span data-en="console errors in the runtime probe" data-zh="运行时巡检的浏览器报错">运行时巡检的浏览器报错</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <div class="section-head">
+      <div>
+        <p class="kicker" data-en="Documents" data-zh="文档">文档</p>
+        <h2 data-en="Every document behind the product" data-zh="产品背后的全部文档">产品背后的全部文档</h2>
+        <p data-en="Requirements, design map, workflows, brainstorming, specs (including log4j-style logging), PMP and Scrum records, issue log and every report." data-zh="需求、设计地图、工作流、头脑风暴、规格说明（含 log4j 风格日志）、PMP 与 Scrum 记录、问题日志以及全部报告。">需求、设计地图、工作流、头脑风暴、规格说明（含 log4j 风格日志）、PMP 与 Scrum 记录、问题日志以及全部报告。</p>
+      </div>
+      <a class="btn ghost" href="docs.html" data-en="Open the library" data-zh="打开文档库">打开文档库</a>
+    </div>
+    <div class="cards">
+      <article class="card"><h3><span data-en="Requirements" data-zh="需求">需求</span></h3><p>1 <span data-en="documents" data-zh="篇文档">篇文档</span></p><p style="margin-top:10px"><a href="docs.html#group-requirements"><span data-en="Browse" data-zh="浏览">浏览</span> →</a></p></article><article class="card"><h3><span data-en="Design &amp; workflow" data-zh="设计与流程">设计与流程</span></h3><p>5 <span data-en="documents" data-zh="篇文档">篇文档</span></p><p style="margin-top:10px"><a href="docs.html#group-design"><span data-en="Browse" data-zh="浏览">浏览</span> →</a></p></article><article class="card"><h3><span data-en="Research &amp; brainstorming" data-zh="研究与头脑风暴">研究与头脑风暴</span></h3><p>4 <span data-en="documents" data-zh="篇文档">篇文档</span></p><p style="margin-top:10px"><a href="docs.html#group-research"><span data-en="Browse" data-zh="浏览">浏览</span> →</a></p></article><article class="card"><h3><span data-en="Specifications" data-zh="规格说明">规格说明</span></h3><p>9 <span data-en="documents" data-zh="篇文档">篇文档</span></p><p style="margin-top:10px"><a href="docs.html#group-specs"><span data-en="Browse" data-zh="浏览">浏览</span> →</a></p></article><article class="card"><h3><span data-en="PMP · Scrum · Agile" data-zh="PMP · Scrum · 敏捷">PMP · Scrum · 敏捷</span></h3><p>10 <span data-en="documents" data-zh="篇文档">篇文档</span></p><p style="margin-top:10px"><a href="docs.html#group-pmp"><span data-en="Browse" data-zh="浏览">浏览</span> →</a></p></article><article class="card"><h3><span data-en="Planning pack (initial)" data-zh="规划包（初期）">规划包（初期）</span></h3><p>8 <span data-en="documents" data-zh="篇文档">篇文档</span></p><p style="margin-top:10px"><a href="docs.html#group-planning"><span data-en="Browse" data-zh="浏览">浏览</span> →</a></p></article><article class="card"><h3><span data-en="Release notes" data-zh="版本记录">版本记录</span></h3><p>1 <span data-en="documents" data-zh="篇文档">篇文档</span></p><p style="margin-top:10px"><a href="docs.html#group-changelog"><span data-en="Browse" data-zh="浏览">浏览</span> →</a></p></article>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <div class="two-col">
+      <div class="panel">
+        <h3 data-en="What is real in this release" data-zh="本版本中已经真实可用">本版本中已经真实可用</h3>
+        <ul class="list-clean">
+          <li><span><span data-en="Seven-step loop with real counters" data-zh="带真实计数的七步闭环">带真实计数的七步闭环</span></span><span class="badge ok"><span data-en="Shipped" data-zh="已交付">已交付</span></span></li>
+          <li><span><span data-en="Technical audit with SSRF protection and diff" data-zh="带 SSRF 防护与差异对比的技术审计">带 SSRF 防护与差异对比的技术审计</span></span><span class="badge ok"><span data-en="Shipped" data-zh="已交付">已交付</span></span></li>
+          <li><span><span data-en="Content studio with claim guard and version diff" data-zh="带事实校验与版本对比的内容工作室">带事实校验与版本对比的内容工作室</span></span><span class="badge ok"><span data-en="Shipped" data-zh="已交付">已交付</span></span></li>
+          <li><span><span data-en="Accounts, roles and session revocation" data-zh="账号、角色与会话吊销">账号、角色与会话吊销</span></span><span class="badge ok"><span data-en="Shipped" data-zh="已交付">已交付</span></span></li>
+          <li><span><span data-en="Automation rules and run-completion callbacks" data-zh="自动化规则与运行完成回调">自动化规则与运行完成回调</span></span><span class="badge ok"><span data-en="Shipped" data-zh="已交付">已交付</span></span></li>
+        </ul>
+      </div>
+      <div class="panel">
+        <h3 data-en="What needs your keys or the next wave" data-zh="需要你的密钥或后续版本">需要你的密钥或后续版本</h3>
+        <ul class="list-clean">
+          <li><span><span data-en="Live sampling needs at least one engine credential" data-zh="真实采样需要至少一个引擎密钥">真实采样需要至少一个引擎密钥</span></span><span class="badge warn">ISS-003</span></li>
+          <li><span><span data-en="Live LLM drafting remains fail-closed until configured" data-zh="在线大模型写作在配置前保持失败关闭">在线大模型写作在配置前保持失败关闭</span></span><span class="badge warn">ISS-027</span></li>
+          <li><span><span data-en="External publishing connectors (W4)" data-zh="外部发布连接器（W4）">外部发布连接器（W4）</span></span><span class="badge neutral">v0.25.0</span></li>
+          <li><span><span data-en="Scheduled reports and alert rules (W5)" data-zh="定时报告与告警规则（W5）">定时报告与告警规则（W5）</span></span><span class="badge neutral">v0.26.0</span></li>
+          <li><span><span data-en="Public API keys and embed widget (W6)" data-zh="公开 API 密钥与嵌入组件（W6）">公开 API 密钥与嵌入组件（W6）</span></span><span class="badge neutral">v0.27.0</span></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <div class="section-head"><div><p class="kicker" data-en="Stack" data-zh="技术栈">技术栈</p><h2 data-en="Boring, testable and disposable" data-zh="朴素、可测试、可替换">朴素、可测试、可替换</h2></div></div>
+    <div class="panel">
+      <p data-en="The metric, extraction and audit maths live in a pure package that sibling projects reuse; the server owns I/O; the workbench owns presentation and contains no business maths." data-zh="指标、抽取与审计的算法放在可被兄弟项目复用的纯函数包里；服务端负责 I/O；工作台只负责呈现，不含业务算法。">指标、抽取与审计的算法放在可被兄弟项目复用的纯函数包里；服务端负责 I/O；工作台只负责呈现，不含业务算法。</p>
+      <p style="display:flex;flex-wrap:wrap;gap:8px;margin:0"><span class="badge neutral">Node.js ≥ 22.5</span><span class="badge neutral">React 18</span><span class="badge neutral">Vite 6</span><span class="badge neutral">SQLite (node:sqlite, WAL)</span><span class="badge neutral">@zentral/geo-core</span><span class="badge neutral">Vitest</span><span class="badge neutral">Playwright / Edge UAT</span><span class="badge neutral">@centralizedhub/logging</span><span class="badge neutral">GitHub Actions</span></p>
+      <p style="margin:16px 0 0"><a href="architecture.html"><span data-en="How the pieces fit together" data-zh="各部分如何协同">各部分如何协同</span> →</a></p>
+    </div>
+    <p class="note" style="margin-top:18px"><span data-en="The demo brand in every screenshot is the sample dataset: 瑞纳乐淘全球购（示例数据）. It is labelled as sample data in the product and is not a customer result." data-zh="所有截图中的演示品牌均为示例数据集：瑞纳乐淘全球购（示例数据）。产品内已明确标注为示例数据，不代表任何客户的实际结果。">所有截图中的演示品牌均为示例数据集：瑞纳乐淘全球购（示例数据）。产品内已明确标注为示例数据，不代表任何客户的实际结果。</span></p>
+  </div>
+</section>
+</main>
+<footer class="site">
+  <div class="wrap">
+    <div>
+      <strong>ZGEO</strong> · v1.0.0 · 2026-12-25<br />
+      <span data-en="Public tour generated from the release evidence of the private ZGEO repository. Product screenshots contain the RENA sample brand only; no customer data is published." data-zh="公开导览由 ZGEO 私有仓库的发布证据自动生成。产品截图仅包含 RENA 示例品牌，不包含任何客户数据。">公开导览由 ZGEO 私有仓库的发布证据自动生成。产品截图仅包含 RENA 示例品牌，不包含任何客户数据。</span>
+    </div>
+    <div>
+      <a href="docs.html" data-en="Documents" data-zh="文档库">文档库</a> ·
+      <a href="evidence.html" data-en="Evidence" data-zh="质量证据">质量证据</a> ·
+      <a href="doc-changelog-changelog.html" data-en="Changelog" data-zh="版本记录">版本记录</a> ·
+      <a href="mailto:zwindhuang@qq.com" data-en="Contact" data-zh="联系我们">联系我们</a>
+    </div>
+  </div>
+</footer>
+<div class="search-overlay" role="dialog" aria-modal="true" aria-label="Search documents">
+  <div class="search-box">
+    <input type="search" placeholder="搜索文档 / Search documents…" aria-label="Search" />
+    <div class="search-results"></div>
+  </div>
+</div>
+<div class="lightbox" role="dialog" aria-modal="true" aria-label="Screenshot"><button type="button" aria-label="Close">×</button><img alt="" /></div>
+</body>
+</html>

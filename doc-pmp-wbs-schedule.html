@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="zh-CN" data-lang="zh">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>ZGEO — WBS, schedule &amp; milestones</title>
+<meta name="description" content="WBS, schedule &amp; milestones · docs/pmp/WBS_SCHEDULE.md" />
+<meta name="color-scheme" content="light" />
+<meta name="theme-color" content="#f8f6fb" />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='26' fill='%236f4ca8'/%3E%3Ctext x='50' y='68' font-size='56' font-family='Segoe UI,Arial' font-weight='700' fill='white' text-anchor='middle'%3EZ%3C/text%3E%3C/svg%3E" />
+<link rel="stylesheet" href="styles.css" />
+<script defer src="app.js"></script>
+</head>
+<body>
+<header class="topbar">
+  <div class="wrap">
+    <a class="brand" href="index.html"><span class="dot">Z</span><span>ZGEO<small data-en="GEO workbench" data-zh="生成式引擎优化工作台">生成式引擎优化工作台</small></span></a>
+    <nav class="nav" aria-label="Main"><a href="index.html" data-en="Overview" data-zh="概览">概览</a><a href="tour.html" data-en="Product tour" data-zh="产品导览">产品导览</a><a href="architecture.html" data-en="Architecture" data-zh="技术架构">技术架构</a><a href="delivery.html" data-en="Delivery" data-zh="项目管理">项目管理</a><a href="docs.html" aria-current="page" data-en="Documents" data-zh="文档库">文档库</a><a href="evidence.html" data-en="Evidence" data-zh="质量证据">质量证据</a></nav>
+    <div class="tools">
+      <button class="icon-btn" type="button" data-action="search" title="Ctrl+K">⌕ <span class="label" data-en="Search" data-zh="搜索">搜索</span></button>
+      <span class="lang-toggle" role="group" aria-label="Language">
+        <button type="button" data-lang="zh" aria-pressed="true">中文</button>
+        <button type="button" data-lang="en" aria-pressed="false">EN</button>
+      </span>
+      <a class="btn" href="mailto:zwindhuang@qq.com?subject=ZGEO%20live%20demo%20request" data-en="Request a live demo" data-zh="申请在线演示">申请在线演示</a>
+      <button class="icon-btn menu-btn" type="button" aria-expanded="false" aria-label="Menu">☰</button>
+    </div>
+  </div>
+</header>
+<main>
+
+<div class="wrap doc-layout">
+  <aside class="sidebar" aria-label="Documents">
+    <div class="group">
+      <h4><span data-en="Requirements" data-zh="需求">需求</span></h4>
+      <a href="doc-requirements-req.html"><span data-en="Requirements baseline v2.0" data-zh="需求基线 v2.0">需求基线 v2.0</span></a>
+    </div>
+    <div class="group">
+      <h4><span data-en="Design &amp; workflow" data-zh="设计与流程">设计与流程</span></h4>
+      <a href="doc-design-design.html"><span data-en="Solution design v2.0" data-zh="方案设计 v2.0">方案设计 v2.0</span></a><a href="doc-design-workflows.html"><span data-en="Workflows W1–W8" data-zh="工作流 W1–W8">工作流 W1–W8</span></a><a href="doc-design-design-map.html"><span data-en="Design map (surface, data, responsibility)" data-zh="设计地图（界面、数据、职责）">设计地图（界面、数据、职责）</span></a><a href="doc-design-adr.html"><span data-en="Architecture decision records" data-zh="架构决策记录">架构决策记录</span></a><a href="doc-design-reuse-guide.html"><span data-en="Reuse guide for sibling projects" data-zh="兄弟项目复用指南">兄弟项目复用指南</span></a>
+    </div>
+    <div class="group">
+      <h4><span data-en="Research &amp; brainstorming" data-zh="研究与头脑风暴">研究与头脑风暴</span></h4>
+      <a href="doc-research-market-research.html"><span data-en="Market &amp; competitor research" data-zh="市场与竞品研究">市场与竞品研究</span></a><a href="doc-research-geo-vs-seo.html"><span data-en="GEO vs SEO" data-zh="GEO 与 SEO 的区别">GEO 与 SEO 的区别</span></a><a href="doc-research-brainstorming.html"><span data-en="Brainstorming log" data-zh="头脑风暴记录">头脑风暴记录</span></a><a href="doc-research-reference-gap-analysis.html"><span data-en="Reference product gap analysis" data-zh="标杆产品差距分析">标杆产品差距分析</span></a>
+    </div>
+    <div class="group">
+      <h4><span data-en="Specifications" data-zh="规格说明">规格说明</span></h4>
+      <a href="doc-specs-api-spec.html"><span data-en="API specification" data-zh="API 规格">API 规格</span></a><a href="doc-specs-data-model.html"><span data-en="Data model" data-zh="数据模型">数据模型</span></a><a href="doc-specs-logging-spec.html"><span data-en="Logging specification (log4j semantics)" data-zh="日志规格（log4j 语义）">日志规格（log4j 语义）</span></a><a href="doc-specs-i18n-spec.html"><span data-en="Internationalisation specification" data-zh="国际化规格">国际化规格</span></a><a href="doc-specs-security-compliance.html"><span data-en="Security &amp; compliance" data-zh="安全与合规">安全与合规</span></a><a href="doc-specs-coding-standards.html"><span data-en="Coding standards" data-zh="编码规范">编码规范</span></a><a href="doc-specs-test-plan.html"><span data-en="Test plan" data-zh="测试计划">测试计划</span></a><a href="doc-specs-fixtures.html"><span data-en="Fixtures &amp; demo data policy" data-zh="样本与演示数据规范">样本与演示数据规范</span></a><a href="doc-specs-zaitools-integration.html"><span data-en="zaitoolsplatform integration" data-zh="zaitoolsplatform 集成">zaitoolsplatform 集成</span></a>
+    </div>
+    <div class="group">
+      <h4><span data-en="PMP · Scrum · Agile" data-zh="PMP · Scrum · 敏捷">PMP · Scrum · 敏捷</span></h4>
+      <a href="doc-pmp-project-charter.html"><span data-en="Project charter" data-zh="项目章程">项目章程</span></a><a href="doc-pmp-wbs-schedule.html" aria-current="page"><span data-en="WBS, schedule &amp; milestones" data-zh="WBS、计划与里程碑">WBS、计划与里程碑</span></a><a href="doc-pmp-risk-register.html"><span data-en="Risk register" data-zh="风险登记册">风险登记册</span></a><a href="doc-pmp-scrum-backlog.html"><span data-en="Scrum product backlog" data-zh="Scrum 产品待办">Scrum 产品待办</span></a><a href="doc-pmp-status-report.html"><span data-en="Sprint status report" data-zh="冲刺状态报告">冲刺状态报告</span></a><a href="doc-pmp-issue-log.html"><span data-en="Issue log" data-zh="问题日志">问题日志</span></a><a href="doc-pmp-revamp-plan.html"><span data-en="Revamp plan, waves W1–W8" data-zh="改版计划（W1–W8）">改版计划（W1–W8）</span></a><a href="doc-pmp-versioning.html"><span data-en="Versioning &amp; release policy" data-zh="版本与发布策略">版本与发布策略</span></a><a href="doc-pmp-test-case-catalog.html"><span data-en="Test case catalogue" data-zh="测试用例目录">测试用例目录</span></a><a href="doc-pmp-button-inventory.html"><span data-en="Button &amp; control inventory" data-zh="按钮与控件清单">按钮与控件清单</span></a>
+    </div>
+    <div class="group">
+      <h4><span data-en="Planning pack (initial)" data-zh="规划包（初期）">规划包（初期）</span></h4>
+      <a href="doc-planning-01-project-analysis-revamp-plan.html"><span data-en="Project analysis &amp; revamp plan" data-zh="项目分析与改版计划">项目分析与改版计划</span></a><a href="doc-planning-02-geo-vs-seo.html"><span data-en="GEO vs SEO (initial brief)" data-zh="GEO 与 SEO（初版）">GEO 与 SEO（初版）</span></a><a href="doc-planning-03-market-competitor-analysis.html"><span data-en="Market &amp; competitor analysis (initial)" data-zh="市场与竞品分析（初版）">市场与竞品分析（初版）</span></a><a href="doc-planning-04-workflow.html"><span data-en="Workflow overview (initial)" data-zh="工作流概览（初版）">工作流概览（初版）</span></a><a href="doc-planning-05-design-map.html"><span data-en="Design map (initial)" data-zh="设计地图（初版）">设计地图（初版）</span></a><a href="doc-planning-06-brainstorm.html"><span data-en="Brainstorm (initial)" data-zh="头脑风暴（初版）">头脑风暴（初版）</span></a><a href="doc-planning-07-pmp-project-plan.html"><span data-en="PMP project plan (initial)" data-zh="PMP 项目计划（初版）">PMP 项目计划（初版）</span></a><a href="doc-planning-08-pmp-scrum-plan.html"><span data-en="PMP Scrum plan (initial)" data-zh="PMP Scrum 计划（初版）">PMP Scrum 计划（初版）</span></a>
+    </div>
+    <div class="group">
+      <h4><span data-en="Release notes" data-zh="版本记录">版本记录</span></h4>
+      <a href="doc-changelog-changelog.html"><span data-en="Changelog" data-zh="版本变更记录">版本变更记录</span></a>
+    </div></aside>
+  <article class="doc">
+    <div class="doc-meta">
+      <span class="badge neutral"><span data-en="PMP · Scrum · Agile" data-zh="PMP · Scrum · 敏捷">PMP · Scrum · 敏捷</span></span>
+      <span class="badge neutral"><code>docs/pmp/WBS_SCHEDULE.md</code></span>
+    </div>
+    <p class="note"><span data-en="Source document rendered as authored. Interface chrome is bilingual; the document keeps its original language so it stays identical to the reviewed copy in the repository." data-zh="本文档按原文呈现。界面外壳为双语，文档正文保持原语言，以确保与仓库中评审过的版本完全一致。">本文档按原文呈现。界面外壳为双语，文档正文保持原语言，以确保与仓库中评审过的版本完全一致。</span></p>
+    <p style="color:var(--mute);font-size:.82rem;margin:-6px 0 14px"><span data-en="Wide tables scroll horizontally." data-zh="表格较宽时可左右滚动。">表格较宽时可左右滚动。</span></p>
+    <div class="prose"><h1 id="wbs-detailed-schedule-timetable">WBS + Detailed Schedule / Timetable</h1>
+<blockquote>Baseline: 2026-12-24 · Cadence: 2-week sprints · Estimate unit: story points (SP) · Capacity assumption: 1 agent-assisted delivery pod (≈ 40 SP/sprint)</blockquote>
+<h2 id="1-wbs-dictionary">1. WBS dictionary</h2>
+<div class="table-wrap"><table><thead><tr><th>WBS</th><th>Work package</th><th>Deliverable</th><th>SP</th><th>Requirement</th></tr></thead><tbody><tr><td>1.1</td><td>Programme setup</td><td>charter, WBS, risk, issue log, backlog</td><td>8</td><td>PMP</td></tr><tr><td>1.2</td><td>Research</td><td>market research, GEO vs SEO, brainstorming</td><td>8</td><td>req §1.2</td></tr><tr><td>2.1</td><td>Monorepo scaffold</td><td>root package.json, workspaces, scripts, ports, env, config loader</td><td>5</td><td>NFR-08/10</td></tr><tr><td>2.2</td><td>Logging &amp; observability</td><td><code>@centralizedhub/logging</code> wiring, MDC, access log, <code>/api/metrics</code></td><td>5</td><td>FR-PL-01/02</td></tr><tr><td>2.3</td><td>Database foundation</td><td>schema DDL, migration runner, repositories, WAL, backup script</td><td>8</td><td>NFR-03/04</td></tr><tr><td>2.4</td><td>Auth &amp; RBAC</td><td>scrypt, JWT, bootstrap, guards, audit trail</td><td>8</td><td>FR-AUTH-01..03</td></tr><tr><td>3.1</td><td>Brand &amp; competitors</td><td>CRUD, aliases, domains</td><td>5</td><td>FR-KB-01</td></tr><tr><td>3.2</td><td>Knowledge graph</td><td>facts, sources, banned claims, CSV/JSON import-export</td><td>8</td><td>FR-KB-02..04</td></tr><tr><td>3.3</td><td>Technical audit engine</td><td>fetcher (SSRF-safe) + robots/llms.txt/JSON-LD/structure rules + scoring</td><td>13</td><td>FR-AU-01..07</td></tr><tr><td>4.1</td><td>Intent &amp; prompt library</td><td>persona→scenario→intent→prompt, versions, CSV import</td><td>8</td><td>FR-PR-01..04</td></tr><tr><td>4.2</td><td>Engine registry &amp; adapters</td><td>openai, perplexity, gemini, OpenAI-compatible (deepseek/kimi/qwen/zhipu/doubao), baidu, generic</td><td>13</td><td>FR-EN-01..05</td></tr><tr><td>4.3</td><td>Credential vault</td><td>AES-256-GCM, masking, rotation, connection test</td><td>5</td><td>FR-EN-02/03</td></tr><tr><td>4.4</td><td>Run orchestrator</td><td>queue, leases, concurrency, retry/backoff, partial failure, idempotency</td><td>13</td><td>FR-RUN-01..05</td></tr><tr><td>5.1</td><td>Analysis pass</td><td>extraction, citations, sentiment, facts, stability</td><td>8</td><td>FR-AN-01..07</td></tr><tr><td>5.2</td><td>Metrics engine</td><td>visibility, citation, SoV, rank, weighting, null semantics</td><td>8</td><td>req §6, design §5</td></tr><tr><td>5.3</td><td>Dashboard &amp; reports</td><td>KPI tiles, trend, competitor matrix, drill-down, exports</td><td>13</td><td>FR-RP-01..04</td></tr><tr><td>6.1</td><td>Content studio</td><td>brief builder, composer, LLM writer, structure score</td><td>13</td><td>FR-CT-01..06</td></tr><tr><td>6.2</td><td>Publish &amp; receipts</td><td>WP REST, webhook, export bundle, job state machine</td><td>8</td><td>FR-PB-01..04</td></tr><tr><td>6.3</td><td>Scheduler &amp; digests</td><td>cron ticks, overlap guard, weekly digest, retention prune</td><td>8</td><td>FR-RUN-06, FR-RP-05</td></tr><tr><td>7.1</td><td>Test &amp; quality</td><td>unit/integration/JUnit XML, coverage gate, browser smoke</td><td>13</td><td>NFR-09</td></tr><tr><td>7.2</td><td>Docs &amp; i18n</td><td>docs suite maintenance, zh/en key parity, README</td><td>5</td><td>FR-PL-04</td></tr><tr><td>8.1</td><td>Reuse enablement</td><td><code>@zentral/geo-core</code> API, public API, embed widget, sibling integration</td><td>13</td><td>G3, FR-PL-02</td></tr><tr><td>8.2</td><td>Intelligence (v2)</td><td>fix-priority, citation-gap, delta attribution, prompt discovery</td><td>21</td><td>roadmap</td></tr></tbody></table></div>
+<h2 id="2-sprint-schedule-dated">2. Sprint schedule (dated)</h2>
+<div class="table-wrap"><table><thead><tr><th>Sprint</th><th>Dates</th><th>Goal</th><th>Committed packages</th><th>SP</th><th>Exit gate</th></tr></thead><tbody><tr><td><strong>S0 Foundation</strong></td><td>2026-12-24 → 2027-01-06</td><td>Run something real</td><td>1.1, 1.2, 2.1, 2.2, 2.3, 2.4</td><td>42</td><td>API boots, login works, DB migrated, logs rolling, <code>/api/health</code> green</td></tr><tr><td><strong>S1 Diagnose</strong></td><td>2027-01-07 → 2027-01-20</td><td>Real audit on a live site</td><td>3.1, 3.2, 3.3 + 7.1 partial</td><td>26 (+buffer)</td><td>3 live sites audited; 7 crawler verdicts correct; KB CRUD + import — <strong>delivered early 2026-12-24 (v0.10.0)</strong>: KB CRUD/import ✅, audit diff ✅, SSRF block ✅, retention ✅, 131 tests ✅; live-site audit demo pending a public target</td></tr><tr><td><strong>S2 Measure</strong></td><td>2027-01-21 → 2027-02-03</td><td>Real samples from a real engine</td><td>4.1, 4.2, 4.3, 4.4</td><td>39</td><td>1 run with ≥20 archived answers via configured provider; unconfigured providers blocked honestly</td></tr><tr><td><strong>S3 Quantify</strong></td><td>2027-02-04 → 2027-02-17</td><td>Numbers you can defend</td><td>5.1, 5.2, 5.3</td><td>29 (+7.1 partial)</td><td>Dashboard shows non-null metrics with drill-down to raw answer; v0.9 tag</td></tr><tr><td><strong>S4 Close the loop</strong></td><td>2027-02-18 → 2027-03-03</td><td>Write, publish, re-measure</td><td>6.1, 6.2, 7.1, 7.2</td><td>39</td><td>1 article published via a real channel; re-run delta visible; <strong>v1.0 release 2027-02-25</strong></td></tr><tr><td><strong>S5 Industrialise</strong></td><td>2027-03-04 → 2027-03-17</td><td>Automation</td><td>6.3 + dashboard polish + fix-priority (8.2 partial)</td><td>34</td><td>Schedules run unattended; digest delivered; overlap guard proven</td></tr><tr><td><strong>S6 Platformise</strong></td><td>2027-03-18 → 2027-03-31</td><td>Reuse</td><td>8.1</td><td>13 (+buffer/tech-debt)</td><td>Sibling project renders ZGEO visibility widget; public API documented</td></tr><tr><td><strong>S7 Intelligence</strong></td><td>2027-04-01 → 2027-04-14</td><td>v2 foundation</td><td>8.2 remainder, Postgres seam spike</td><td>34</td><td>Prioritised fix list with impact model; Postgres migration plan accepted</td></tr></tbody></table></div>
+<h2 id="3-milestone-gates">3. Milestone gates</h2>
+<div class="table-wrap"><table><thead><tr><th>Milestone</th><th>Date</th><th>Gate criteria (all must pass)</th></tr></thead><tbody><tr><td>M0 Charter approved</td><td>2026-12-24</td><td>req.md + design.md baselined, backlog populated</td></tr><tr><td>M1 Foundation</td><td>2027-01-06</td><td>boots, login, migrations idempotent, logs rolling, tests green</td></tr><tr><td>M2 Audit proven</td><td>2027-01-20</td><td>audit detects a genuine blocker on a real site; evidence strings verified manually</td></tr><tr><td>M3 First real sample</td><td>2027-02-03</td><td>≥20 archived answers; cost ledger populated; partial-failure path demonstrated</td></tr><tr><td>M4 Metrics defensible</td><td>2027-02-17</td><td>every KPI has numerator/denominator/samples; null semantics tested</td></tr><tr><td>M5 v1.0 release</td><td>2027-02-25</td><td>full loop demonstrated; DoD checklist per feature; JUnit artefacts published</td></tr><tr><td>M6 Automation</td><td>2027-03-17</td><td>unattended schedule run + digest + retention prune evidenced by logs</td></tr><tr><td>M7 Reuse</td><td>2027-03-31</td><td>sibling project consuming package; API doc reviewed</td></tr><tr><td>M8 v2 plan</td><td>2027-04-14</td><td>roadmap + ADR for Postgres and intelligence features</td></tr></tbody></table></div>
+<h2 id="4-iteration-timetable-intra-sprint-rhythm">4. Iteration timetable (intra-sprint rhythm)</h2>
+<div class="table-wrap"><table><thead><tr><th>Day</th><th>Activity</th><th>Output</th></tr></thead><tbody><tr><td>D1 AM</td><td>Sprint planning: confirm goal, pull stories, define acceptance tests</td><td>sprint backlog</td></tr><tr><td>D1 PM</td><td>Architecture/design touchpoint; update ADRs if needed</td><td>ADR delta</td></tr><tr><td>D2–D4</td><td>Build: backend modules with tests first where behaviour is tricky</td><td>code + unit tests</td></tr><tr><td>D5</td><td>Integration checkpoint: wire API ↔ UI, run full test suite</td><td>green suite or issue log entries</td></tr><tr><td>D6–D7</td><td>Build continued; documentation updated alongside</td><td>docs delta</td></tr><tr><td>D8</td><td>Hardening: error paths, empty/blocked states, i18n keys, logging review</td><td>defect list</td></tr><tr><td>D9 AM</td><td>Test pass: unit + integration + browser smoke; coverage check</td><td>JUnit XML</td></tr><tr><td>D9 PM</td><td>Sprint review demo + stakeholder feedback</td><td>demo notes</td></tr><tr><td>D10 AM</td><td>Retrospective; update risk register + issue log</td><td>process changes</td></tr><tr><td>D10 PM</td><td>Release/tag (if gate) + status report</td><td>tag, status report</td></tr></tbody></table></div>
+<h2 id="5-dependencies">5. Dependencies</h2>
+<pre><code>2.1 → 2.2 → 2.3 → 2.4        (nothing works before foundation)
+2.4 → 3.1 → 3.2 → 3.3        (audit needs brand domains)
+3.2 → 6.1                    (content grounding needs facts)
+4.2 → 4.3 → 4.4              (adapters need vault; runs need adapters)
+4.4 → 5.1 → 5.2 → 5.3        (analysis needs samples; metrics need analysis)
+5.1 → 6.1                    (brief uses competitor citation gaps)
+6.1 → 6.2 → 6.3              (publish needs approved content)
+5.2 → 8.1                    (public API exposes metrics)</code></pre>
+<p>Critical path: <code>2.3 → 2.4 → 3.1 → 4.2 → 4.4 → 5.1 → 5.2 → 6.1 → 6.2</code>.</p>
+<h2 id="6-release-calendar">6. Release calendar</h2>
+<div class="table-wrap"><table><thead><tr><th>Version</th><th>Date</th><th>Content</th></tr></thead><tbody><tr><td>v0.9.0</td><td>2027-02-17</td><td>foundation + audit + real monitoring + metrics (beta)</td></tr><tr><td>v1.0.0</td><td>2027-02-25</td><td>content studio + publishing + hardened release</td></tr><tr><td>v1.1.0</td><td>2027-03-17</td><td>scheduler, digests, fix-priority, attribution</td></tr><tr><td>v1.2.0</td><td>2027-03-31</td><td>public API, embed widget, sibling reuse</td></tr><tr><td>v2.0.0</td><td>2027-04-14+</td><td>intelligence layer, Postgres, multi-locale scale</td></tr></tbody></table></div>
+<h2 id="7-control-points">7. Control points</h2>
+<ul><li><strong>Weekly</strong> burndown check against committed SP; &gt;15% variance → re-plan in refinement (not silently absorbed).</li><li><strong>Definition of Ready</strong>: story has acceptance criteria, requirement id, test id, UI states defined.</li><li><strong>Definition of Done</strong>: see <code>req.md</code> §7.</li><li><strong>Escalation</strong>: blocker older than 1 sprint day → issue log with owner + next action; affects gate → notify sponsor.</li></ul>
+<h2 id="3-delivery-log-updated-2026-12-24">3. Delivery log (updated 2026-12-24)</h2>
+<div class="table-wrap"><table><thead><tr><th>Version</th><th>Date</th><th>Delivered</th><th>Evidence</th><th>Status</th></tr></thead><tbody><tr><td>v0.10.0</td><td>2026-12-24</td><td>Foundation + KB + audit + retention; 131 tests</td><td><code>reports/junit/TEST-zgeo.xml</code></td><td>Shipped</td></tr><tr><td>v0.11.0</td><td>2026-12-24</td><td>UAT harness (Edge/Playwright), loop engineering, i18n runtime fix</td><td><code>reports/uat/UAT_REPORT.md</code></td><td>Shipped</td></tr><tr><td>v0.12.0</td><td>2026-12-24</td><td>E7 content studio (brief → composer → claim guard → approve), 164 tests + 13 UAT</td><td><code>docs/pmp/TEST_CASE_CATALOG.md</code></td><td>Shipped</td></tr><tr><td>v0.13.0</td><td>2026-12-24</td><td>Single-origin preview (API serves built UI on 0.0.0.0), GUI revamp, reference gap analysis</td><td><code>screenshots/v0.13.1/</code></td><td>Shipped</td></tr><tr><td>v0.13.1</td><td>2026-12-24</td><td>Full screenshot inventory, hardcoding audit, dual-remote GitHub backup</td><td><code>screenshots/v0.13.1/MANIFEST.json</code></td><td>Shipped</td></tr></tbody></table></div>
+<h2 id="4-detailed-timetable-next-four-sprints">4. Detailed timetable — next four sprints</h2>
+<p>Sprint length 2 weeks, Monday start. Each row is a verifiable milestone, not a wish.</p>
+<h3 id="s2-measure-blocked-on-iss-003-provider-key">S2 Measure (blocked on ISS-003 provider key)</h3>
+<div class="table-wrap"><table><thead><tr><th>Week</th><th>Milestone</th><th>Exit test</th></tr></thead><tbody><tr><td>W1</td><td>Owner supplies one API key; engine connection test returns 200</td><td><code>POST /api/engines/:id/test</code> → <code>connected:true</code></td></tr><tr><td>W1</td><td>First real run: 20 prompts × 1 engine</td><td>run status <code>completed</code>, samples = 20</td></tr><tr><td>W2</td><td>Second engine added; partial-failure path exercised</td><td>run completes with per-engine error receipts</td></tr><tr><td>W2</td><td>Metrics show non-null visibility/citation</td><td>analytics <code>value !== null</code> for the window</td></tr></tbody></table></div>
+<h3 id="s3-quantify">S3 Quantify</h3>
+<div class="table-wrap"><table><thead><tr><th>Week</th><th>Milestone</th><th>Exit test</th></tr></thead><tbody><tr><td>W1</td><td>Drill-down from KPI to raw answer + citation list</td><td>UAT scenario asserts sample drawer content</td></tr><tr><td>W2</td><td>Trend chart with honest gaps (missing days flagged, not zero-filled)</td><td>chart data contains <code>null</code> markers</td></tr><tr><td>W2</td><td>CSV/JSON export of metrics and samples</td><td>download verified in UAT</td></tr></tbody></table></div>
+<h3 id="s4-studio-completion-e7-remainder-e8-start">S4 Studio completion (E7 remainder + E8 start)</h3>
+<div class="table-wrap"><table><thead><tr><th>Week</th><th>Milestone</th><th>Exit test</th></tr></thead><tbody><tr><td>W1</td><td>LLM drafting method behind the same claim guard (needs key)</td><td>draft <code>method:&quot;llm&quot;</code> still blocked on banned claim</td></tr><tr><td>W2</td><td>WordPress/webhook publish job + receipt</td><td>publish job state machine test</td></tr><tr><td>W2</td><td>Manuscript library filters by status/channel</td><td>UAT scenario</td></tr></tbody></table></div>
+<h3 id="s5-strategy-reference-parity-keyless">S5 Strategy (reference parity, keyless)</h3>
+<div class="table-wrap"><table><thead><tr><th>Week</th><th>Milestone</th><th>Exit test</th></tr></thead><tbody><tr><td>W1</td><td>US-1101 strategy map graph (persona → scene → intent → prompt) with coverage counts</td><td>screenshot + API test for coverage numbers</td></tr><tr><td>W2</td><td>US-1102 persona/scene/intent profile fields, US-1104 competitor SoV timeline</td><td>3 new UAT scenarios</td></tr></tbody></table></div>
+<h3 id="standing-gates-every-release">Standing gates (every release)</h3>
+<ol><li><code>npm test</code> green, <code>npm run uat</code> green, <code>npm run build</code> green.</li><li><code>npm run audit:hardcode --strict</code> clean.</li><li><code>npm run screenshots</code> produces a full inventory for the new version.</li><li>Docs (status, issue log, catalog) updated before the tag is cut.</li></ol></div>
+  </article>
+</div>
+</main>
+<footer class="site">
+  <div class="wrap">
+    <div>
+      <strong>ZGEO</strong> · v1.0.0 · 2026-12-25<br />
+      <span data-en="Public tour generated from the release evidence of the private ZGEO repository. Product screenshots contain the RENA sample brand only; no customer data is published." data-zh="公开导览由 ZGEO 私有仓库的发布证据自动生成。产品截图仅包含 RENA 示例品牌，不包含任何客户数据。">公开导览由 ZGEO 私有仓库的发布证据自动生成。产品截图仅包含 RENA 示例品牌，不包含任何客户数据。</span>
+    </div>
+    <div>
+      <a href="docs.html" data-en="Documents" data-zh="文档库">文档库</a> ·
+      <a href="evidence.html" data-en="Evidence" data-zh="质量证据">质量证据</a> ·
+      <a href="doc-changelog-changelog.html" data-en="Changelog" data-zh="版本记录">版本记录</a> ·
+      <a href="mailto:zwindhuang@qq.com" data-en="Contact" data-zh="联系我们">联系我们</a>
+    </div>
+  </div>
+</footer>
+<div class="search-overlay" role="dialog" aria-modal="true" aria-label="Search documents">
+  <div class="search-box">
+    <input type="search" placeholder="搜索文档 / Search documents…" aria-label="Search" />
+    <div class="search-results"></div>
+  </div>
+</div>
+<div class="lightbox" role="dialog" aria-modal="true" aria-label="Screenshot"><button type="button" aria-label="Close">×</button><img alt="" /></div>
+</body>
+</html>

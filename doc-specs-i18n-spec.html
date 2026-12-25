@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="zh-CN" data-lang="zh">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>ZGEO — Internationalisation specification</title>
+<meta name="description" content="Internationalisation specification · docs/specs/I18N_SPEC.md" />
+<meta name="color-scheme" content="light" />
+<meta name="theme-color" content="#f8f6fb" />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='26' fill='%236f4ca8'/%3E%3Ctext x='50' y='68' font-size='56' font-family='Segoe UI,Arial' font-weight='700' fill='white' text-anchor='middle'%3EZ%3C/text%3E%3C/svg%3E" />
+<link rel="stylesheet" href="styles.css" />
+<script defer src="app.js"></script>
+</head>
+<body>
+<header class="topbar">
+  <div class="wrap">
+    <a class="brand" href="index.html"><span class="dot">Z</span><span>ZGEO<small data-en="GEO workbench" data-zh="生成式引擎优化工作台">生成式引擎优化工作台</small></span></a>
+    <nav class="nav" aria-label="Main"><a href="index.html" data-en="Overview" data-zh="概览">概览</a><a href="tour.html" data-en="Product tour" data-zh="产品导览">产品导览</a><a href="architecture.html" data-en="Architecture" data-zh="技术架构">技术架构</a><a href="delivery.html" data-en="Delivery" data-zh="项目管理">项目管理</a><a href="docs.html" aria-current="page" data-en="Documents" data-zh="文档库">文档库</a><a href="evidence.html" data-en="Evidence" data-zh="质量证据">质量证据</a></nav>
+    <div class="tools">
+      <button class="icon-btn" type="button" data-action="search" title="Ctrl+K">⌕ <span class="label" data-en="Search" data-zh="搜索">搜索</span></button>
+      <span class="lang-toggle" role="group" aria-label="Language">
+        <button type="button" data-lang="zh" aria-pressed="true">中文</button>
+        <button type="button" data-lang="en" aria-pressed="false">EN</button>
+      </span>
+      <a class="btn" href="mailto:zwindhuang@qq.com?subject=ZGEO%20live%20demo%20request" data-en="Request a live demo" data-zh="申请在线演示">申请在线演示</a>
+      <button class="icon-btn menu-btn" type="button" aria-expanded="false" aria-label="Menu">☰</button>
+    </div>
+  </div>
+</header>
+<main>
+
+<div class="wrap doc-layout">
+  <aside class="sidebar" aria-label="Documents">
+    <div class="group">
+      <h4><span data-en="Requirements" data-zh="需求">需求</span></h4>
+      <a href="doc-requirements-req.html"><span data-en="Requirements baseline v2.0" data-zh="需求基线 v2.0">需求基线 v2.0</span></a>
+    </div>
+    <div class="group">
+      <h4><span data-en="Design &amp; workflow" data-zh="设计与流程">设计与流程</span></h4>
+      <a href="doc-design-design.html"><span data-en="Solution design v2.0" data-zh="方案设计 v2.0">方案设计 v2.0</span></a><a href="doc-design-workflows.html"><span data-en="Workflows W1–W8" data-zh="工作流 W1–W8">工作流 W1–W8</span></a><a href="doc-design-design-map.html"><span data-en="Design map (surface, data, responsibility)" data-zh="设计地图（界面、数据、职责）">设计地图（界面、数据、职责）</span></a><a href="doc-design-adr.html"><span data-en="Architecture decision records" data-zh="架构决策记录">架构决策记录</span></a><a href="doc-design-reuse-guide.html"><span data-en="Reuse guide for sibling projects" data-zh="兄弟项目复用指南">兄弟项目复用指南</span></a>
+    </div>
+    <div class="group">
+      <h4><span data-en="Research &amp; brainstorming" data-zh="研究与头脑风暴">研究与头脑风暴</span></h4>
+      <a href="doc-research-market-research.html"><span data-en="Market &amp; competitor research" data-zh="市场与竞品研究">市场与竞品研究</span></a><a href="doc-research-geo-vs-seo.html"><span data-en="GEO vs SEO" data-zh="GEO 与 SEO 的区别">GEO 与 SEO 的区别</span></a><a href="doc-research-brainstorming.html"><span data-en="Brainstorming log" data-zh="头脑风暴记录">头脑风暴记录</span></a><a href="doc-research-reference-gap-analysis.html"><span data-en="Reference product gap analysis" data-zh="标杆产品差距分析">标杆产品差距分析</span></a>
+    </div>
+    <div class="group">
+      <h4><span data-en="Specifications" data-zh="规格说明">规格说明</span></h4>
+      <a href="doc-specs-api-spec.html"><span data-en="API specification" data-zh="API 规格">API 规格</span></a><a href="doc-specs-data-model.html"><span data-en="Data model" data-zh="数据模型">数据模型</span></a><a href="doc-specs-logging-spec.html"><span data-en="Logging specification (log4j semantics)" data-zh="日志规格（log4j 语义）">日志规格（log4j 语义）</span></a><a href="doc-specs-i18n-spec.html" aria-current="page"><span data-en="Internationalisation specification" data-zh="国际化规格">国际化规格</span></a><a href="doc-specs-security-compliance.html"><span data-en="Security &amp; compliance" data-zh="安全与合规">安全与合规</span></a><a href="doc-specs-coding-standards.html"><span data-en="Coding standards" data-zh="编码规范">编码规范</span></a><a href="doc-specs-test-plan.html"><span data-en="Test plan" data-zh="测试计划">测试计划</span></a><a href="doc-specs-fixtures.html"><span data-en="Fixtures &amp; demo data policy" data-zh="样本与演示数据规范">样本与演示数据规范</span></a><a href="doc-specs-zaitools-integration.html"><span data-en="zaitoolsplatform integration" data-zh="zaitoolsplatform 集成">zaitoolsplatform 集成</span></a>
+    </div>
+    <div class="group">
+      <h4><span data-en="PMP · Scrum · Agile" data-zh="PMP · Scrum · 敏捷">PMP · Scrum · 敏捷</span></h4>
+      <a href="doc-pmp-project-charter.html"><span data-en="Project charter" data-zh="项目章程">项目章程</span></a><a href="doc-pmp-wbs-schedule.html"><span data-en="WBS, schedule &amp; milestones" data-zh="WBS、计划与里程碑">WBS、计划与里程碑</span></a><a href="doc-pmp-risk-register.html"><span data-en="Risk register" data-zh="风险登记册">风险登记册</span></a><a href="doc-pmp-scrum-backlog.html"><span data-en="Scrum product backlog" data-zh="Scrum 产品待办">Scrum 产品待办</span></a><a href="doc-pmp-status-report.html"><span data-en="Sprint status report" data-zh="冲刺状态报告">冲刺状态报告</span></a><a href="doc-pmp-issue-log.html"><span data-en="Issue log" data-zh="问题日志">问题日志</span></a><a href="doc-pmp-revamp-plan.html"><span data-en="Revamp plan, waves W1–W8" data-zh="改版计划（W1–W8）">改版计划（W1–W8）</span></a><a href="doc-pmp-versioning.html"><span data-en="Versioning &amp; release policy" data-zh="版本与发布策略">版本与发布策略</span></a><a href="doc-pmp-test-case-catalog.html"><span data-en="Test case catalogue" data-zh="测试用例目录">测试用例目录</span></a><a href="doc-pmp-button-inventory.html"><span data-en="Button &amp; control inventory" data-zh="按钮与控件清单">按钮与控件清单</span></a>
+    </div>
+    <div class="group">
+      <h4><span data-en="Planning pack (initial)" data-zh="规划包（初期）">规划包（初期）</span></h4>
+      <a href="doc-planning-01-project-analysis-revamp-plan.html"><span data-en="Project analysis &amp; revamp plan" data-zh="项目分析与改版计划">项目分析与改版计划</span></a><a href="doc-planning-02-geo-vs-seo.html"><span data-en="GEO vs SEO (initial brief)" data-zh="GEO 与 SEO（初版）">GEO 与 SEO（初版）</span></a><a href="doc-planning-03-market-competitor-analysis.html"><span data-en="Market &amp; competitor analysis (initial)" data-zh="市场与竞品分析（初版）">市场与竞品分析（初版）</span></a><a href="doc-planning-04-workflow.html"><span data-en="Workflow overview (initial)" data-zh="工作流概览（初版）">工作流概览（初版）</span></a><a href="doc-planning-05-design-map.html"><span data-en="Design map (initial)" data-zh="设计地图（初版）">设计地图（初版）</span></a><a href="doc-planning-06-brainstorm.html"><span data-en="Brainstorm (initial)" data-zh="头脑风暴（初版）">头脑风暴（初版）</span></a><a href="doc-planning-07-pmp-project-plan.html"><span data-en="PMP project plan (initial)" data-zh="PMP 项目计划（初版）">PMP 项目计划（初版）</span></a><a href="doc-planning-08-pmp-scrum-plan.html"><span data-en="PMP Scrum plan (initial)" data-zh="PMP Scrum 计划（初版）">PMP Scrum 计划（初版）</span></a>
+    </div>
+    <div class="group">
+      <h4><span data-en="Release notes" data-zh="版本记录">版本记录</span></h4>
+      <a href="doc-changelog-changelog.html"><span data-en="Changelog" data-zh="版本变更记录">版本变更记录</span></a>
+    </div></aside>
+  <article class="doc">
+    <div class="doc-meta">
+      <span class="badge neutral"><span data-en="Specifications" data-zh="规格说明">规格说明</span></span>
+      <span class="badge neutral"><code>docs/specs/I18N_SPEC.md</code></span>
+    </div>
+    <p class="note"><span data-en="Source document rendered as authored. Interface chrome is bilingual; the document keeps its original language so it stays identical to the reviewed copy in the repository." data-zh="本文档按原文呈现。界面外壳为双语，文档正文保持原语言，以确保与仓库中评审过的版本完全一致。">本文档按原文呈现。界面外壳为双语，文档正文保持原语言，以确保与仓库中评审过的版本完全一致。</span></p>
+    <p style="color:var(--mute);font-size:.82rem;margin:-6px 0 14px"><span data-en="Wide tables scroll horizontally." data-zh="表格较宽时可左右滚动。">表格较宽时可左右滚动。</span></p>
+    <div class="prose"><h1 id="i18n-specification">i18n Specification</h1>
+<h2 id="1-principle">1. Principle</h2>
+<p>Every user-visible string comes from a locale file. No mixed-language screens, ever (recurring defect in the owner&#39;s other projects, tracked as ISS-010).</p>
+<h2 id="2-structure">2. Structure</h2>
+<pre><code>apps/web/src/i18n/
+  index.js        # provider, t(), interpolation, locale persistence
+  zh-CN.json      # canonical key set
+  en-US.json      # must be key-identical</code></pre>
+<p>Keys are namespaced by surface then concept:</p>
+<pre><code data-lang="json">{
+  &quot;nav.overview&quot;: &quot;总览&quot;,
+  &quot;kpi.visibility&quot;: &quot;AI 可见性&quot;,
+  &quot;state.not_measured&quot;: &quot;未测量&quot;,
+  &quot;reason.no_credential&quot;: &quot;尚未配置任何 AI 引擎密钥&quot;,
+  &quot;action.configure_engine&quot;: &quot;配置引擎&quot;
+}</code></pre>
+<h2 id="3-rules">3. Rules</h2>
+<ol><li><code>zh-CN.json</code> is authored first; <code>en-US.json</code> must match keys exactly (parity test fails the build).</li><li>Values may be objects only one level deep (grouping), never nested deeper.</li><li>Interpolation uses <code>{name}</code> placeholders; no string concatenation in components.</li><li>Pluralisation: avoided by phrasing (e.g. &quot;样本数：{n}&quot;) to keep both locales grammatically safe.</li><li>Numbers/dates formatted with <code>Intl</code> using the active locale.</li><li>Error codes map to <code>error.&lt;CODE&gt;</code> keys; unknown code falls back to <code>error.INTERNAL_ERROR</code> and shows the raw code in small text (never a stack).</li></ol>
+<h2 id="4-non-translatable-values">4. Non-translatable values</h2>
+<p>Brand names, engine names, provider error messages, file paths and raw log excerpts stay verbatim and are rendered in a monospace style so users know they are data, not UI.</p>
+<h2 id="5-verification">5. Verification</h2>
+<p><code>scripts/check-i18n.mjs</code> asserts: (a) identical key sets, (b) every <code>t(&#39;…&#39;)</code> literal found in <code>src/**</code> exists in both files, (c) no CJK characters in <code>en-US.json</code>, (d) no <code>lorem</code> placeholders. Runs in <code>npm test</code>.</p></div>
+  </article>
+</div>
+</main>
+<footer class="site">
+  <div class="wrap">
+    <div>
+      <strong>ZGEO</strong> · v1.0.0 · 2026-12-25<br />
+      <span data-en="Public tour generated from the release evidence of the private ZGEO repository. Product screenshots contain the RENA sample brand only; no customer data is published." data-zh="公开导览由 ZGEO 私有仓库的发布证据自动生成。产品截图仅包含 RENA 示例品牌，不包含任何客户数据。">公开导览由 ZGEO 私有仓库的发布证据自动生成。产品截图仅包含 RENA 示例品牌，不包含任何客户数据。</span>
+    </div>
+    <div>
+      <a href="docs.html" data-en="Documents" data-zh="文档库">文档库</a> ·
+      <a href="evidence.html" data-en="Evidence" data-zh="质量证据">质量证据</a> ·
+      <a href="doc-changelog-changelog.html" data-en="Changelog" data-zh="版本记录">版本记录</a> ·
+      <a href="mailto:zwindhuang@qq.com" data-en="Contact" data-zh="联系我们">联系我们</a>
+    </div>
+  </div>
+</footer>
+<div class="search-overlay" role="dialog" aria-modal="true" aria-label="Search documents">
+  <div class="search-box">
+    <input type="search" placeholder="搜索文档 / Search documents…" aria-label="Search" />
+    <div class="search-results"></div>
+  </div>
+</div>
+<div class="lightbox" role="dialog" aria-modal="true" aria-label="Screenshot"><button type="button" aria-label="Close">×</button><img alt="" /></div>
+</body>
+</html>
