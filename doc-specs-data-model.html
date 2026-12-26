@@ -32,6 +32,10 @@
 <div class="wrap doc-layout">
   <aside class="sidebar" aria-label="Documents">
     <div class="group">
+      <h4><span data-en="Documentation hub" data-zh="文档总览">文档总览</span></h4>
+      <a href="doc-hub-readme.html"><span data-en="Documentation hub (index of everything)" data-zh="文档总览（全部索引）">文档总览（全部索引）</span></a>
+    </div>
+    <div class="group">
       <h4><span data-en="Requirements" data-zh="需求">需求</span></h4>
       <a href="doc-requirements-req.html"><span data-en="Requirements baseline v2.0" data-zh="需求基线 v2.0">需求基线 v2.0</span></a>
     </div>
@@ -68,7 +72,7 @@
     <p style="color:var(--mute);font-size:.82rem;margin:-6px 0 14px"><span data-en="Wide tables scroll horizontally." data-zh="表格较宽时可左右滚动。">表格较宽时可左右滚动。</span></p>
     <div class="prose"><h1 id="data-model-specification">Data Model Specification</h1>
 <p>Engine: SQLite (<code>node:sqlite</code>), <code>journal_mode=WAL</code>, <code>foreign_keys=ON</code>, <code>synchronous=NORMAL</code>. All ids are prefixed ULIDs (<code>br_</code>, <code>run_</code>, <code>smp_</code>, <code>pr_</code>, …) for debuggability. All timestamps are ISO-8601 UTC strings. Booleans are <code>INTEGER 0|1</code>.</p>
-<p>Authoritative DDL: <a href="../../apps/api/src/db/schema.sql"><code>../../apps/api/src/db/schema.sql</code></a>.</p>
+<p>Authoritative DDL: <code>../../apps/api/src/db/schema.sql</code>.</p>
 <h2 id="1-tenancy-identity">1. Tenancy &amp; identity</h2>
 <div class="table-wrap"><table><thead><tr><th>Table</th><th>Columns (key ones)</th><th>Notes</th></tr></thead><tbody><tr><td><code>workspaces</code></td><td><code>id,name,created_at</code></td><td>single workspace per deployment in v1; column kept for v2 SaaS</td></tr><tr><td><code>users</code></td><td><code>id,workspace_id,email UNIQUE,password_hash,password_salt,role,name,created_at,last_login_at,disabled_at</code></td><td>scrypt; roles <code>owner,admin,operator,editor,viewer</code>; legacy CHECK rebuilt transactionally; disable preserves audit/FKs</td></tr><tr><td><code>sessions</code></td><td><code>id,user_id,jti,expires_at,revoked_at,created_at</code></td><td>role/disable/admin reset revoke all; self password change keeps current <code>jti</code> and revokes other devices</td></tr><tr><td><code>audit_log</code></td><td><code>id,actor_id,action,entity,entity_id,payload_hash,ip,created_at</code></td><td>append-only</td></tr></tbody></table></div>
 <h2 id="2-brand-domain">2. Brand domain</h2>
